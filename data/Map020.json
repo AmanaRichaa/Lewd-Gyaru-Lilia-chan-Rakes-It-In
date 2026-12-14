@@ -2471,7 +2471,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "You got an allowance of \\$30000\\\\ yen!"
+                                "\\$You got 30,000 yen in allowance!"
                             ],
                             "_original": "\\$30000\\円のおこづかいをもらった！"
                         },

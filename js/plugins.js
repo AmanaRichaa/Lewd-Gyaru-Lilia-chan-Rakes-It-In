@@ -90,7 +90,7 @@ var $plugins = [{
     "menuWindowPictureScale": "85",
     "menuHelpSettings": "",
     "menuHelpWindowEnable": "true",
-    "menuHelpTexts": "[\"{\\\"symbol\\\":\\\"アイテム\\\",\\\"helpText\\\":\\\"Use obtained items.\\\"}\",\"{\\\"symbol\\\":\\\"スキル\\\",\\\"helpText\\\":\\\"Use learned skills.\\\"}\",\"{\\\"symbol\\\":\\\"装備\\\",\\\"helpText\\\":\\\"Change equipment.\\\"}\",\"{\\\"symbol\\\":\\\"ステータス\\\",\\\"helpText\\\":\\\"Check status.\\\"}\",\"{\\\"symbol\\\":\\\"並び替え\\\",\\\"helpText\\\":\\\"Change party order.\\\"}\",\"{\\\"symbol\\\":\\\"オプション\\\",\\\"helpText\\\":\\\"Open the Options menu.\\\"}\",\"{\\\"symbol\\\":\\\"セーブ\\\",\\\"helpText\\\":\\\"Open the Save menu.\\\"}\",\"{\\\"symbol\\\":\\\"ゲーム終了\\\",\\\"helpText\\\":\\\"Exit the game.\\\"}\"]",
+    "menuHelpTexts": "[\"{\\\"symbol\\\":\\\"Items\\\",\\\"helpText\\\":\\\"Use obtained items.\\\"}\",\"{\\\"symbol\\\":\\\"Skills\\\",\\\"helpText\\\":\\\"Use learned skills.\\\"}\",\"{\\\"symbol\\\":\\\"Equip\\\",\\\"helpText\\\":\\\"Change equipment.\\\"}\",\"{\\\"symbol\\\":\\\"Status\\\",\\\"helpText\\\":\\\"Check status.\\\"}\",\"{\\\"symbol\\\":\\\"Formation\\\",\\\"helpText\\\":\\\"Change party order.\\\"}\",\"{\\\"symbol\\\":\\\"Options\\\",\\\"helpText\\\":\\\"Open the Options menu.\\\"}\",\"{\\\"symbol\\\":\\\"Save\\\",\\\"helpText\\\":\\\"Open the Save menu.\\\"}\",\"{\\\"symbol\\\":\\\"End Game\\\",\\\"helpText\\\":\\\"Exit the game.\\\"}\"]",
     "leftBlockLabel": "Location: ",
     "leftBlockValue": "$gameMap.displayName()",
     "leftBlockAlign": "left",

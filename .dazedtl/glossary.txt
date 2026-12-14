@@ -37,6 +37,8 @@
 角オナ (corner-humping) - Desk-corner masturbation referenced in Classroom 3-B (Map010 E3).
 なんだか物足りないエンド (Somehow Unsatisfied Ending) - Ending banner when Lilia earns enough for the outfit but not the bag (Map026 E2/P1).
 大満足エンド (Totally Satisfied Ending) - Ending banner when Lilia earns enough for both the outfit and bag (Map026 E2/P3).
+アンモニア臭 (ammonia smell) - Boys' Restroom arousal trigger introduced in Map014 E4 P1 C4 / Map036 E1 P0 C4 and recalled in CE2 C11.
+円 (yen) - Currency unit for System.json currencyUnit and all 9 allowance payout notifications.
 
 # Enemies
 ゴブリン (Goblin)

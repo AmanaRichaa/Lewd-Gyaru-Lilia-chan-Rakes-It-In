@@ -113,7 +113,7 @@
         "startX": 0,
         "startY": 0
     },
-    "currencyUnit": "円",
+    "currencyUnit": "yen",
     "defeatMe": {
         "name": "Defeat1",
         "pan": 0,
@@ -444,7 +444,7 @@
             "escapeStart": "%1 fled!",
             "escapeFailure": "But escape failed!",
             "victory": "%1 was victorious!",
-            "defeat": "%1 was defeated",
+            "defeat": "%1 was defeated.",
             "obtainExp": "Gained %1 %2",
             "obtainGold": "Obtained %1\\G in cash!",
             "obtainItem": "Obtained %1!",
@@ -459,7 +459,7 @@
             "actorLoss": "%1 lost %3 %2!",
             "actorDrain": "%1 had %3 %2 drained!",
             "actorNoDamage": "%1 took no damage!",
-            "actorNoHit": "Miss!　%1 took no damage!",
+            "actorNoHit": "Miss! %1 took no damage!",
             "enemyDamage": "Dealt %2 damage to %1!",
             "enemyRecovery": "%1 recovered %3 %2!",
             "enemyGain": "%1 gained %3 %2!",

@@ -1980,7 +1980,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "You got \\$53000\\\\ yen in allowance!"
+                                "\\$You got 53,000 yen in allowance!"
                             ],
                             "_original": "\\$53000\\円のおこづかいをもらった！"
                         },

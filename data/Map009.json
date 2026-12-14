@@ -1961,7 +1961,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "You got \\$10000\\\\ yen in allowance!"
+                                "\\$You got 10,000 yen in allowance!"
                             ],
                             "_original": "\\$10000\\円のおこづかいをもらった！"
                         },
@@ -2008,7 +2008,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Well, take care～♡\\F[h_001_sl]"
+                                "Well, stay perky～♡\\F[h_001_sl]"
                             ],
                             "_original": "それじゃあ元気でね～♡　\\F[h_001_sl]"
                         },
