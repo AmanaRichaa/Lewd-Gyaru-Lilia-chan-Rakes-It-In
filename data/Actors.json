@@ -1,0 +1,26 @@
+[
+    null,
+    {
+        "id": 1,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "!$TV_Body_hiroin",
+        "classId": 9,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "Hiroine_01",
+        "traits": [],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "リリア",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    }
+]
