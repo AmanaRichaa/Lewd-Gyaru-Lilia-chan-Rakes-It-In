@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "教室1-A",
+    "displayName": "Classroom 1-A",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2401,22 +2401,17 @@
                                 0,
                                 0,
                                 2,
-                                "右の女子"
-                            ]
+                                "Girl on the Right"
+                            ],
+                            "_original": "右の女子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうそう！それでさ～！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さきったらそのあと……って言ったのよ～！"
-                            ]
+                                "…Yeah, exactly! And then, get this～! Saki goes, \"……\"!"
+                            ],
+                            "_original": "…そうそう！それでさ～！\nさきったらそのあと……って言ったのよ～！"
                         },
                         {
                             "code": 101,
@@ -2426,29 +2421,17 @@
                                 0,
                                 0,
                                 2,
-                                "左の女子"
-                            ]
+                                "Girl on the Left"
+                            ],
+                            "_original": "左の女子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あはははっ！うける～っ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…あ～～でも、さきらしいっちゃ、さきらしいよね～！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あははははっ！"
-                            ]
+                                "Ahahaha! That's hilarious～! …Ah～, but I mean, that does\nsound like Saki, doesn't it～? Ahahahaha!"
+                            ],
+                            "_original": "あはははっ！うける～っ！\n…あ～～でも、さきらしいっちゃ、さきらしいよね～！\nあははははっ！"
                         },
                         {
                             "code": 0,
@@ -2518,15 +2501,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子"
-                            ]
+                                "Boy"
+                            ],
+                            "_original": "男子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
+                                "Hmm～..."
+                            ],
+                            "_original": "う～ん…。"
                         },
                         {
                             "code": 101,
@@ -2536,22 +2521,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子"
-                            ]
+                                "Boy"
+                            ],
+                            "_original": "男子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここなら家で勉強するより集中できるかと思ったのに、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "二人の声が大きくて、ぜんぜん集中できない…。"
-                            ]
+                                "I thought I'd be able to focus better here than at home, but\nthose two are talking so loud I can't concentrate at all..."
+                            ],
+                            "_original": "ここなら家で勉強するより集中できるかと思ったのに、\n二人の声が大きくて、ぜんぜん集中できない…。"
                         },
                         {
                             "code": 101,
@@ -2568,15 +2548,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "僕が勝手に勉強してるだけだから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あの二人が悪いってわけじゃないんだけど…。"
-                            ]
+                                "I mean, I'm the one who chose to study here, so it's not\nlike it's their fault..."
+                            ],
+                            "_original": "僕が勝手に勉強してるだけだから、\nあの二人が悪いってわけじゃないんだけど…。"
                         },
                         {
                             "code": 0,
@@ -2646,22 +2620,17 @@
                                 0,
                                 0,
                                 2,
-                                "右の女子"
-                            ]
+                                "Girl on the Right"
+                            ],
+                            "_original": "右の女子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうそう！それでさ～！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さきったらそのあと……って言ったのよ～！"
-                            ]
+                                "…Yeah, exactly! And then, get this～! Saki goes, \"……\"!"
+                            ],
+                            "_original": "…そうそう！それでさ～！\nさきったらそのあと……って言ったのよ～！"
                         },
                         {
                             "code": 101,
@@ -2671,29 +2640,17 @@
                                 0,
                                 0,
                                 2,
-                                "左の女子"
-                            ]
+                                "Girl on the Left"
+                            ],
+                            "_original": "左の女子"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あはははっ！うける～っ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…あ～～でも、さきらしいっちゃ、さきらしいよね～！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あははははっ！"
-                            ]
+                                "Ahahaha! That's hilarious～! …Ah～, but I mean, that does\nsound like Saki, doesn't it～? Ahahahaha!"
+                            ],
+                            "_original": "あはははっ！うける～っ！\n…あ～～でも、さきらしいっちゃ、さきらしいよね～！\nあははははっ！"
                         },
                         {
                             "code": 0,

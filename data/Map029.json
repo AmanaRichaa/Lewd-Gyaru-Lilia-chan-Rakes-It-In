@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "放送室",
+    "displayName": "Broadcast Room",
     "encounterList": [],
     "encounterStep": 30,
     "height": 13,
@@ -1250,8 +1250,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あっ♡…あん♡あっ♡あっ♡あっ♡"
-                            ]
+                                "Ah♡... Ahn♡ Ah♡ Ah♡ Ah♡"
+                            ],
+                            "_original": "あっ♡…あん♡あっ♡あっ♡あっ♡"
                         },
                         {
                             "code": 101,
@@ -1261,22 +1262,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ…防音室のおかげで誰にも邪魔されず"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "エロ動画見ながらしこれるの最高だな…っ！"
-                            ]
+                                "Haa... Thank fuck this room's soundproof. I can watch porn\nand jerk off without anyone bothering me... This is the\nbest!"
+                            ],
+                            "_original": "はぁ…防音室のおかげで誰にも邪魔されず\nエロ動画見ながらしこれるの最高だな…っ！"
                         },
                         {
                             "code": 101,
@@ -1286,15 +1282,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しこしこしこしこしこっ！"
-                            ]
+                                "Stroke, stroke, stroke, stroke, stroke!"
+                            ],
+                            "_original": "しこしこしこしこしこっ！"
                         },
                         {
                             "code": 101,
@@ -1311,8 +1309,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あん♡あん♡あっ♡あっ♡あんっ♡"
-                            ]
+                                "Ahn♡ Ahn♡ Ah♡ Ah♡ Ahn♡"
+                            ],
+                            "_original": "あん♡あん♡あっ♡あっ♡あんっ♡"
                         },
                         {
                             "code": 101,
@@ -1322,22 +1321,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ…はぁ…っ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "たまんねぇ…。"
-                            ]
+                                "Hah... hah...! So fucking good..."
+                            ],
+                            "_original": "はぁ…はぁ…っ！\nたまんねぇ…。"
                         },
                         {
                             "code": 101,
@@ -1347,15 +1341,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しこしこっ！しこしこっ！しこしこしこしこっ！"
-                            ]
+                                "Stroke, stroke! Stroke, stroke! Stroke, stroke, stroke!"
+                            ],
+                            "_original": "しこしこっ！しこしこっ！しこしこしこしこっ！"
                         },
                         {
                             "code": 101,
@@ -1365,22 +1361,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すっげーえろいおっぱい…っ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…吸いつきて～！"
-                            ]
+                                "Those tits are so fucking hot...! ...I wanna suck on 'em so\nbad!"
+                            ],
+                            "_original": "すっげーえろいおっぱい…っ！\n…吸いつきて～！"
                         },
                         {
                             "code": 101,
@@ -1390,22 +1381,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あははっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "確かにこの女優さん、いいおっぱいだね～♡　\\F[h_001]"
-                            ]
+                                "Ahaha♡ Yeah, that actress has pretty nice tits～♡\\F[h_001]"
+                            ],
+                            "_original": "あははっ♡\n確かにこの女優さん、いいおっぱいだね～♡　\\F[h_001]"
                         },
                         {
                             "code": 101,
@@ -1415,22 +1401,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうだろう？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まじでたまんねー…って。"
-                            ]
+                                "Right? They're fucking amazing... Wait."
+                            ],
+                            "_original": "そうだろう？\nまじでたまんねー…って。"
                         },
                         {
                             "code": 205,
@@ -1509,15 +1490,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おわっ！"
-                            ]
+                                "Wah!"
+                            ],
+                            "_original": "おわっ！"
                         },
                         {
                             "code": 101,
@@ -1527,15 +1510,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なっ、なんでいんだっ？"
-                            ]
+                                "W-what are you doing in here?!"
+                            ],
+                            "_original": "なっ、なんでいんだっ？"
                         },
                         {
                             "code": 101,
@@ -1545,22 +1530,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だって～開いてたしっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…あっ！そのまま見ながらしこってていいよ～♡　\\F[h_001]"
-                            ]
+                                "The door was open～♡ ...Oh! You can keep watching and jerking\noff～♡\\F[h_001]"
+                            ],
+                            "_original": "だって～開いてたしっ♡\n…あっ！そのまま見ながらしこってていいよ～♡　\\F[h_001]"
                         },
                         {
                             "code": 101,
@@ -1570,22 +1550,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ちんぽガッチガチでつらいでしょ～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "このまま～リリアが見ててあげるね～♡　\\F[h_003]"
-                            ]
+                                "Your cock's so hard it hurts, huh～♡ Just keep going. I'll\nwatch～♡\\F[h_003]"
+                            ],
+                            "_original": "ちんぽガッチガチでつらいでしょ～♡\nこのまま～リリアが見ててあげるね～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1595,22 +1570,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほらっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "し～～こ♡し～～こ♡　\\F[h_002]"
-                            ]
+                                "Go on♡ Stro～ke♡ Stro～ke♡\\F[h_002]"
+                            ],
+                            "_original": "ほらっ♡\nし～～こ♡し～～こ♡　\\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -1620,22 +1590,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いやっ！？無理だろっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "見られながらとか恥ずかしいわっ！"
-                            ]
+                                "What?! No way! It's embarrassing with you watching!"
+                            ],
+                            "_original": "いやっ！？無理だろっ！\n見られながらとか恥ずかしいわっ！"
                         },
                         {
                             "code": 101,
@@ -1645,15 +1610,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "くそっ…せっかくの俺のしこしこタイムが…。"
-                            ]
+                                "Damn it... There goes my precious jerk-off time..."
+                            ],
+                            "_original": "くそっ…せっかくの俺のしこしこタイムが…。"
                         },
                         {
                             "code": 101,
@@ -1663,22 +1630,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え～…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "しこしこしてる姿、もっと見てたかったのにぃ～♡　\\F[h_006]"
-                            ]
+                                "Aww～...♡ I wanted to watch you jerk off a little longer～♡\\F[h_006]"
+                            ],
+                            "_original": "え～…♡\nしこしこしてる姿、もっと見てたかったのにぃ～♡　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -1688,22 +1650,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺だって…邪魔されなかったら"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ヌキたかったわ…。"
-                            ]
+                                "I wanted to get off too... before you walked in on me..."
+                            ],
+                            "_original": "俺だって…邪魔されなかったら\nヌキたかったわ…。"
                         },
                         {
                             "code": 101,
@@ -1713,22 +1670,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふ～んっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なら代わりに～リリアがヌいてあげよっか？　\\F[h_003]"
-                            ]
+                                "Hmm～♡ Want me to get you off instead?\\F[h_003]"
+                            ],
+                            "_original": "ふ～んっ♡\nなら代わりに～リリアがヌいてあげよっか？　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1738,15 +1690,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも～おこづかいはもらうよ♡　\\F[h_003]"
-                            ]
+                                "But I'll need a little allowance♡\\F[h_003]"
+                            ],
+                            "_original": "でも～おこづかいはもらうよ♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1756,15 +1710,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…からかってるんだろ？"
-                            ]
+                                "...You're messing with me, right?"
+                            ],
+                            "_original": "…からかってるんだろ？"
                         },
                         {
                             "code": 101,
@@ -1774,15 +1730,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なわけないじゃんっ♡　\\F[h_002]"
-                            ]
+                                "Of course not♡\\F[h_002]"
+                            ],
+                            "_original": "なわけないじゃんっ♡　\\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -1792,22 +1750,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いいの？動画じゃ触れないよ？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "リリアのおまんこで、しこしこできるのにっ！　\\F[h_002]"
-                            ]
+                                "You sure you wanna pass? You can't touch a video, y'know.\nYou could be jerking off with my pussy instead!\\F[h_002]"
+                            ],
+                            "_original": "いいの？動画じゃ触れないよ？\nリリアのおまんこで、しこしこできるのにっ！　\\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -1817,22 +1770,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "良いの！？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっ！…いくら？"
-                            ]
+                                "I can?! Huh?! ...How much?"
+                            ],
+                            "_original": "良いの！？\nえっ！…いくら？"
                         },
                         {
                             "code": 101,
@@ -1842,29 +1790,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ～…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ヤれるって思ったらちんぽビクンビクン"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "反応しちゃってんじゃんっ♡　\\F[h_003]"
-                            ]
+                                "Ah～...♡ Look at your cock twitching just 'cause you think\nyou're gonna get to fuck me♡\\F[h_003]"
+                            ],
+                            "_original": "あ～…♡\nヤれるって思ったらちんぽビクンビクン\n反応しちゃってんじゃんっ♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1874,15 +1810,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっろ～っ♡　\\F[h_003]"
-                            ]
+                                "Sooo dirty～♡\\F[h_003]"
+                            ],
+                            "_original": "えっろ～っ♡　\\F[h_003]"
                         },
                         {
                             "code": 230,
@@ -1899,15 +1837,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…でいいよ♡　\\F[h_003]"
-                            ]
+                                "...should do it♡\\F[h_003]"
+                            ],
+                            "_original": "…でいいよ♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1917,15 +1857,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…ゴクリ。）"
-                            ]
+                                "(...Gulp.)"
+                            ],
+                            "_original": "（…ゴクリ。）"
                         },
                         {
                             "code": 101,
@@ -1935,15 +1877,17 @@
                                 0,
                                 0,
                                 2,
-                                "放送部員"
-                            ]
+                                "Broadcast Club Member"
+                            ],
+                            "_original": "放送部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よ…よろしく。"
-                            ]
+                                "O-okay. Please."
+                            ],
+                            "_original": "よ…よろしく。"
                         },
                         {
                             "code": 101,
@@ -1953,15 +1897,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ…ヤろっか♡　\\F[h_003]"
-                            ]
+                                "So... wanna fuck?♡\\F[h_003]"
+                            ],
+                            "_original": "じゃあ…ヤろっか♡　\\F[h_003]"
                         },
                         {
                             "code": 230,

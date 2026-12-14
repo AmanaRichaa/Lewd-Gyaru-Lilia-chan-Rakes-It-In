@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "通路",
+    "displayName": "Hallway",
     "encounterList": [],
     "encounterStep": 30,
     "height": 17,
@@ -3146,15 +3146,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "せんせ～たち、いるかな～？　\\F[h_003_sl]"
-                            ]
+                                "Wonder if the teachers are still around～?\\F[h_003_sl]"
+                            ],
+                            "_original": "せんせ～たち、いるかな～？　\\F[h_003_sl]"
                         },
                         {
                             "code": 101,
@@ -3164,22 +3166,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "生活指導のせんせ～によく怒られるけど"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なんだかんだリリアにやさしいんだよね～♡　\\F[h_003_sl]"
-                            ]
+                                "The Head of Guidance is always telling me off, but he's\npretty nice to me, all things considered～♡\\F[h_003_sl]"
+                            ],
+                            "_original": "生活指導のせんせ～によく怒られるけど\nなんだかんだリリアにやさしいんだよね～♡　\\F[h_003_sl]"
                         },
                         {
                             "code": 230,
@@ -3196,22 +3193,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そっちもいってみよっかな～？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつもお世話になってるし♡　\\F[h_001_sl]"
-                            ]
+                                "Maybe I'll stop by there too～? He's always looking out for\nme, after all♡\\F[h_001_sl]"
+                            ],
+                            "_original": "そっちもいってみよっかな～？\nいつもお世話になってるし♡　\\F[h_001_sl]"
                         },
                         {
                             "code": 123,

@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "教室(朝)",
+    "displayName": "Classroom (Morning)",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2957,22 +2957,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それでさー、リリア～、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そのあと…なことがあってさ～。"
-                            ]
+                                "So, Lilia～, after that... this thing happened."
+                            ],
+                            "_original": "それでさー、リリア～、\nそのあと…なことがあってさ～。"
                         },
                         {
                             "code": 101,
@@ -2982,15 +2977,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…って、リリア聞いてる？"
-                            ]
+                                "...Wait, Lilia, are you listening?"
+                            ],
+                            "_original": "…って、リリア聞いてる？"
                         },
                         {
                             "code": 101,
@@ -3000,15 +2997,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふえっ！？　\\F[h_004]"
-                            ]
+                                "Hwah!?\\F[h_004]"
+                            ],
+                            "_original": "ふえっ！？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3018,15 +3017,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア…寝てたでしょ？"
-                            ]
+                                "Lilia... you were asleep, weren't you?"
+                            ],
+                            "_original": "リリア…寝てたでしょ？"
                         },
                         {
                             "code": 101,
@@ -3036,15 +3037,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっ、起きてるよ～。　\\F[h_002]"
-                            ]
+                                "I-I'm awake～.\\F[h_002]"
+                            ],
+                            "_original": "おっ、起きてるよ～。　\\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -3054,15 +3057,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人2"
-                            ]
+                                "Friend 2"
+                            ],
+                            "_original": "友人2"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おはよう、ふたりとも～！"
-                            ]
+                                "Morning, you two～!"
+                            ],
+                            "_original": "おはよう、ふたりとも～！"
                         },
                         {
                             "code": 101,
@@ -3072,15 +3077,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリアと友人1"
-                            ]
+                                "Lilia and Friend 1"
+                            ],
+                            "_original": "リリアと友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おはよう～！　　\\F[h_001]"
-                            ]
+                                "Morning～!\\F[h_001]"
+                            ],
+                            "_original": "おはよう～！　　\\F[h_001]"
                         },
                         {
                             "code": 101,
@@ -3090,22 +3097,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人2"
-                            ]
+                                "Friend 2"
+                            ],
+                            "_original": "友人2"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そういえばリリア～、知ってる？"
-                            ]
+                                "Oh! Hey, Lilia, did you hear?"
+                            ],
+                            "_original": "あっ！\nそういえばリリア～、知ってる？"
                         },
                         {
                             "code": 101,
@@ -3115,22 +3117,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人2"
-                            ]
+                                "Friend 2"
+                            ],
+                            "_original": "友人2"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアの好きなブランドの"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "服とバッグが新しく出るらしいよ～♡"
-                            ]
+                                "Your favorite brand's dropping some new clothes and a bag～♡"
+                            ],
+                            "_original": "リリアの好きなブランドの\n服とバッグが新しく出るらしいよ～♡"
                         },
                         {
                             "code": 101,
@@ -3140,15 +3137,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そっ、そうなのっ！？　\\F[h_004]"
-                            ]
+                                "R-Really!?\\F[h_004]"
+                            ],
+                            "_original": "そっ、そうなのっ！？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3158,22 +3157,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あれ？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "知らなかったんだ、リリア。"
-                            ]
+                                "...Huh? You didn't know, Lilia?"
+                            ],
+                            "_original": "…あれ？\n知らなかったんだ、リリア。"
                         },
                         {
                             "code": 101,
@@ -3183,15 +3177,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人2"
-                            ]
+                                "Friend 2"
+                            ],
+                            "_original": "友人2"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今回の、いつも以上にかわいいらしいよ～♡"
-                            ]
+                                "Apparently, this drop's even cuter than usual～♡"
+                            ],
+                            "_original": "今回の、いつも以上にかわいいらしいよ～♡"
                         },
                         {
                             "code": 101,
@@ -3201,22 +3197,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え～…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "絶対ほしいやつじゃんっ♡　\\F[h_006]"
-                            ]
+                                "Ugh... I totally want them♡\\F[h_006]"
+                            ],
+                            "_original": "え～…。\n絶対ほしいやつじゃんっ♡　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -3226,22 +3217,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…でも買えないでしょ、リリア。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "たしか今…金欠でしょ？"
-                            ]
+                                "...But you can't buy them, Lilia. You're kinda... broke\nright now, aren't you?"
+                            ],
+                            "_original": "…でも買えないでしょ、リリア。\nたしか今…金欠でしょ？"
                         },
                         {
                             "code": 101,
@@ -3251,22 +3237,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ううう…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そうなの…。　\\F[h_006]"
-                            ]
+                                "Uuugh... Yeah, I am...\\F[h_006]"
+                            ],
+                            "_original": "ううう…。\nそうなの…。　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -3276,22 +3257,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ～…ほしい、ほしい、ほしい！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なんでリリア、金欠なの～！　\\F[h_006]"
-                            ]
+                                "Aah... I want them, I want them, I want them! Why am I so\nbroke～!?\\F[h_006]"
+                            ],
+                            "_original": "あ～…ほしい、ほしい、ほしい！\nなんでリリア、金欠なの～！　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -3301,22 +3277,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まあ、お金つかったらないよね～！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今回はあきらめな～。"
-                            ]
+                                "Well, that's what happens when you spend all your money!\nJust sit this one out～."
+                            ],
+                            "_original": "まあ、お金つかったらないよね～！\n今回はあきらめな～。"
                         },
                         {
                             "code": 101,
@@ -3326,22 +3297,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人2"
-                            ]
+                                "Friend 2"
+                            ],
+                            "_original": "友人2"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうそう！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "話題に出しといてあれだけど、ブランド物は高いしさっ！"
-                            ]
+                                "Yeah! I know I'm the one who brought it up, but designer\nstuff is expensive!"
+                            ],
+                            "_original": "そうそう！\n話題に出しといてあれだけど、ブランド物は高いしさっ！"
                         },
                         {
                             "code": 101,
@@ -3351,15 +3317,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え～…。　\\F[h_006]"
-                            ]
+                                "Aww...\\F[h_006]"
+                            ],
+                            "_original": "え～…。　\\F[h_006]"
                         },
                         {
                             "code": 242,

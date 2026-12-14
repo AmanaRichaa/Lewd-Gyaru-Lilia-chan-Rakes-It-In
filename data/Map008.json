@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "女子トイレ1F",
+    "displayName": "Girls' Restroom (1F)",
     "encounterList": [],
     "encounterStep": 30,
     "height": 12,
@@ -1356,22 +1356,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "トイレに来たら"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…おしっこしたくなっちゃった。　\\F[h_002]"
-                            ]
+                                "I came to the bathroom ...and now I kinda gotta pee.\\F[h_002]"
+                            ],
+                            "_original": "トイレに来たら\n…おしっこしたくなっちゃった。　\\F[h_002]"
                         },
                         {
                             "code": 205,
@@ -1500,15 +1495,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふー…すっきりした♡　\\F[h_003]"
-                            ]
+                                "Phew... that's better♡\\F[h_003]"
+                            ],
+                            "_original": "ふー…すっきりした♡　\\F[h_003]"
                         },
                         {
                             "code": 122,

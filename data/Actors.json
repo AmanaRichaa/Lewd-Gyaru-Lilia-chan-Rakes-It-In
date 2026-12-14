@@ -18,9 +18,12 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "リリア",
+        "name": "Lilia",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "リリア"
+        }
     }
 ]

@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "教室3-B",
+    "displayName": "Classroom 3-B",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2401,15 +2401,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…んっ♡んぅ♡…あっ♡…あんっ♡"
-                            ]
+                                "...Mmh♡ Nnh♡...ah♡...ahn♡"
+                            ],
+                            "_original": "…んっ♡んぅ♡…あっ♡…あんっ♡"
                         },
                         {
                             "code": 101,
@@ -2419,22 +2421,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ…♡はぁ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "角オナ気持ちいい…っ♡"
-                            ]
+                                "Hah...♡ Hah...♡ Corner-humping feels so good...♡"
+                            ],
+                            "_original": "はぁ…♡はぁ…♡\n角オナ気持ちいい…っ♡"
                         },
                         {
                             "code": 101,
@@ -2444,15 +2441,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…♡　\\F[h_003]"
-                            ]
+                                "…♡\\F[h_003]"
+                            ],
+                            "_original": "…♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -2462,15 +2461,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あっ♡…あっ♡…んっ♡…んはぁ♡"
-                            ]
+                                "Ah♡...ah♡...mmh♡...nhah♡"
+                            ],
+                            "_original": "あっ♡…あっ♡…んっ♡…んはぁ♡"
                         },
                         {
                             "code": 205,
@@ -2525,15 +2526,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…って！"
-                            ]
+                                "...Wait!"
+                            ],
+                            "_original": "…って！"
                         },
                         {
                             "code": 205,
@@ -2612,15 +2615,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "わあっ！？"
-                            ]
+                                "Waaah?!"
+                            ],
+                            "_original": "わあっ！？"
                         },
                         {
                             "code": 101,
@@ -2630,22 +2635,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あー…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "角オナ、きもち～よね～♡　\\F[h_003]"
-                            ]
+                                "Ah...♡ Corner-humping feels sooo good, doesn't it～?♡\\F[h_003]"
+                            ],
+                            "_original": "あー…♡\n角オナ、きもち～よね～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -2655,15 +2655,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…いっ、いつから？"
-                            ]
+                                "...H-how long have you been there?"
+                            ],
+                            "_original": "…いっ、いつから？"
                         },
                         {
                             "code": 101,
@@ -2673,29 +2675,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ちょっと前からかな～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんな気にしなくていいから♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さっ、つづきしていいよ～♡　\\F[h_003]"
-                            ]
+                                "A little while, I guess～♡ Don't mind me♡ Go on, you can keep\ngoing～♡\\F[h_003]"
+                            ],
+                            "_original": "ちょっと前からかな～♡\nそんな気にしなくていいから♡\nさっ、つづきしていいよ～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -2705,15 +2695,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……見られながらなんてできないよ。"
-                            ]
+                                "......I can't do it with you watching."
+                            ],
+                            "_original": "……見られながらなんてできないよ。"
                         },
                         {
                             "code": 101,
@@ -2723,15 +2715,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そう？　\\F[h_004]"
-                            ]
+                                "...Really?\\F[h_004]"
+                            ],
+                            "_original": "…そう？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -2741,22 +2735,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ならリリア、行くね♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ばいば～い♡　\\F[h_001]"
-                            ]
+                                "Then I'll get going♡ Bye-byeee♡\\F[h_001]"
+                            ],
+                            "_original": "ならリリア、行くね♡\nばいば～い♡　\\F[h_001]"
                         },
                         {
                             "code": 205,
@@ -2870,15 +2859,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ…っ♡…んはぁ♡…はっ♡…あっ♡"
-                            ]
+                                "Hah...♡ ...Mmhah♡ ...Hah♡ ...Ah♡"
+                            ],
+                            "_original": "はぁ…っ♡…んはぁ♡…はっ♡…あっ♡"
                         },
                         {
                             "code": 101,
@@ -2888,15 +2879,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んっ♡…んっ♡…んぅっ♡…んはっ♡"
-                            ]
+                                "Mmh♡ ...Mmh♡ ...Nnh♡ ...Nhah♡"
+                            ],
+                            "_original": "んっ♡…んっ♡…んぅっ♡…んはっ♡"
                         },
                         {
                             "code": 101,
@@ -2906,15 +2899,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…♡　\\F[h_003]"
-                            ]
+                                "…♡\\F[h_003]"
+                            ],
+                            "_original": "…♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -2924,15 +2919,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……あ、あのさ。"
-                            ]
+                                "...H-hey."
+                            ],
+                            "_original": "……あ、あのさ。"
                         },
                         {
                             "code": 101,
@@ -2942,15 +2939,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そっとしといて。"
-                            ]
+                                "...Could you just leave me alone?"
+                            ],
+                            "_original": "…そっとしといて。"
                         },
                         {
                             "code": 101,
@@ -2960,15 +2959,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "イけないから…。"
-                            ]
+                                "I can't cum like this..."
+                            ],
+                            "_original": "イけないから…。"
                         },
                         {
                             "code": 101,
@@ -2978,29 +2979,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんごめん♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごく気持ちよさそうだから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "見入っちゃってたよ～♡　\\F[h_003]"
-                            ]
+                                "Sorry, sorry♡ You looked like you were feeling so good, I\ncouldn't stop watching～♡\\F[h_003]"
+                            ],
+                            "_original": "ごめんごめん♡\nすっごく気持ちよさそうだから\n見入っちゃってたよ～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -3010,22 +2999,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気持ちよくイけるといいね～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ばいば～い♡　\\F[h_001]"
-                            ]
+                                "Hope you have a nice orgasm～♡ Bye-byeee♡\\F[h_001]"
+                            ],
+                            "_original": "気持ちよくイけるといいね～♡\nばいば～い♡　\\F[h_001]"
                         },
                         {
                             "code": 101,
@@ -3035,15 +3019,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……本当に邪魔しないでね。"
-                            ]
+                                "...Seriously, don't interrupt me again, okay?"
+                            ],
+                            "_original": "……本当に邪魔しないでね。"
                         },
                         {
                             "code": 123,
@@ -3112,15 +3098,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あんっ♡あ…っ♡…あんっ♡…ああっ♡"
-                            ]
+                                "Ahn♡ Ah...♡...ahn♡...aah♡"
+                            ],
+                            "_original": "あんっ♡あ…っ♡…あんっ♡…ああっ♡"
                         },
                         {
                             "code": 101,
@@ -3130,15 +3118,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…♡　\\F[h_003]"
-                            ]
+                                "…♡\\F[h_003]"
+                            ],
+                            "_original": "…♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -3148,15 +3138,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう、何度邪魔するのよ！"
-                            ]
+                                "Ugh, how many times are you gonna interrupt me?!"
+                            ],
+                            "_original": "もう、何度邪魔するのよ！"
                         },
                         {
                             "code": 101,
@@ -3166,15 +3158,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう知らないっ！"
-                            ]
+                                "Fine, I don't care anymore!"
+                            ],
+                            "_original": "もう知らないっ！"
                         },
                         {
                             "code": 101,
@@ -3184,15 +3178,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁっ♡あっ♡あっ♡ああんっ♡"
-                            ]
+                                "Hah♡ Ah♡ Ah♡ Aahn♡"
+                            ],
+                            "_original": "はぁっ♡あっ♡あっ♡ああんっ♡"
                         },
                         {
                             "code": 101,
@@ -3202,22 +3198,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んあっ♡…ああんっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イクッ♡イクッ♡…イクッ♡"
-                            ]
+                                "Nngh♡...aahn♡ I'm cumming♡ I'm cumming♡...I'm cumming♡"
+                            ],
+                            "_original": "んあっ♡…ああんっ♡\nイクッ♡イクッ♡…イクッ♡"
                         },
                         {
                             "code": 250,
@@ -3239,15 +3230,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…んはああっ♡♡"
-                            ]
+                                "...Mmmhaaah♡♡"
+                            ],
+                            "_original": "…んはああっ♡♡"
                         },
                         {
                             "code": 230,
@@ -3264,22 +3257,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごいえっちでかわいかった♡　\\F[h_002]"
-                            ]
+                                "Ooh～♡ You were so hot and cute♡\\F[h_002]"
+                            ],
+                            "_original": "お～♡\nすっごいえっちでかわいかった♡　\\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -3289,15 +3277,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…だまって♡"
-                            ]
+                                "...Shut up♡"
+                            ],
+                            "_original": "…だまって♡"
                         },
                         {
                             "code": 123,
@@ -3366,15 +3356,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…今は余韻に浸ってるから♡"
-                            ]
+                                "...I'm still basking in the afterglow♡"
+                            ],
+                            "_original": "…今は余韻に浸ってるから♡"
                         },
                         {
                             "code": 101,
@@ -3384,15 +3376,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんね～邪魔して♡　\\F[h_003]"
-                            ]
+                                "Sorry for interrupting～♡\\F[h_003]"
+                            ],
+                            "_original": "ごめんね～邪魔して♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -3402,15 +3396,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…本当だよ。"
-                            ]
+                                "...You sure did."
+                            ],
+                            "_original": "…本当だよ。"
                         },
                         {
                             "code": 101,
@@ -3420,15 +3416,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ばいば～い♡　\\F[h_003]"
-                            ]
+                                "Bye-byeee♡\\F[h_003]"
+                            ],
+                            "_original": "ばいば～い♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -3438,15 +3436,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん。ばいばい。"
-                            ]
+                                "Yeah. Bye-bye."
+                            ],
+                            "_original": "うん。ばいばい。"
                         },
                         {
                             "code": 0,
@@ -3523,15 +3523,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へっ？　\\F[h_004_sl]"
-                            ]
+                                "Huh?\\F[h_004_sl]"
+                            ],
+                            "_original": "へっ？　\\F[h_004_sl]"
                         },
                         {
                             "code": 101,
@@ -3541,15 +3543,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なんか、がんがん音がしてるような…。　\\F[h_004_sl]"
-                            ]
+                                "Sounds like there's some loud banging...\\F[h_004_sl]"
+                            ],
+                            "_original": "なんか、がんがん音がしてるような…。　\\F[h_004_sl]"
                         },
                         {
                             "code": 123,

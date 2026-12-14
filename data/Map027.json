@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "職員室",
+    "displayName": "Staff Room",
     "encounterList": [],
     "encounterStep": 30,
     "height": 12,
@@ -1225,22 +1225,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "残業続きで…きつい。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "仕事が多すぎるよ…。"
-                            ]
+                                "Overtime again... I'm beat. I've got way too much work..."
+                            ],
+                            "_original": "残業続きで…きつい。\n仕事が多すぎるよ…。"
                         },
                         {
                             "code": 101,
@@ -1250,15 +1245,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ああ、癒しが欲しい…切実に。"
-                            ]
+                                "Ah, I could really use a chance to unwind... I'm desperate."
+                            ],
+                            "_original": "ああ、癒しが欲しい…切実に。"
                         },
                         {
                             "code": 101,
@@ -1268,15 +1265,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なら、リリアが先生を癒してあげよっか♡"
-                            ]
+                                "Well, how about I help you unwind, Sensei?♡"
+                            ],
+                            "_original": "なら、リリアが先生を癒してあげよっか♡"
                         },
                         {
                             "code": 401,
@@ -1362,22 +1361,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "わっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "誰もいないと思ってたからびっくりした！"
-                            ]
+                                "Whoa! I thought I was alone. You startled me!"
+                            ],
+                            "_original": "わっ！\n誰もいないと思ってたからびっくりした！"
                         },
                         {
                             "code": 205,
@@ -1432,15 +1426,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっと…なんだって？"
-                            ]
+                                "Um... what did you say?"
+                            ],
+                            "_original": "えっと…なんだって？"
                         },
                         {
                             "code": 101,
@@ -1450,22 +1446,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、リリアが癒してあげようかって話♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もちろん…ただではないけど♡"
-                            ]
+                                "I said, wanna let me help you unwind?♡ Of course... it's not\nfree♡"
+                            ],
+                            "_original": "だから、リリアが癒してあげようかって話♡\nもちろん…ただではないけど♡"
                         },
                         {
                             "code": 401,
@@ -1482,29 +1473,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ…ただじゃないならそれなら遠慮しておこうかな。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "先生、疲れてるからさ、早く仕事を終わらせたいから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その…。"
-                            ]
+                                "Oh... if it's not free, I think I'll pass. I'm tired, you\nsee, and I'd like to finish my work as soon as I can, so,\num..."
+                            ],
+                            "_original": "あ…ただじゃないならそれなら遠慮しておこうかな。\n先生、疲れてるからさ、早く仕事を終わらせたいから\nその…。"
                         },
                         {
                             "code": 205,
@@ -1583,22 +1562,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ、本当にいいの？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おこづかいくれたら…"
-                            ]
+                                "Huh, you sure? If you'd given me a little allowance..."
+                            ],
+                            "_original": "えっ、本当にいいの？\nおこづかいくれたら…"
                         },
                         {
                             "code": 401,
@@ -1634,22 +1608,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "良いこと…してあげたのに♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そっか…先生、癒しはいらないか…。そっか。"
-                            ]
+                                "I would've done something... nice for you♡ I see... Guess\nyou don't need help unwinding, Sensei... Okay."
+                            ],
+                            "_original": "良いこと…してあげたのに♡\nそっか…先生、癒しはいらないか…。そっか。"
                         },
                         {
                             "code": 401,
@@ -1804,22 +1773,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まっ、待ちなさい！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "せ、先生、すっごく癒されたくなっちゃったな！ハハッ！"
-                            ]
+                                "W-Wait a second! I-I just realized I could really use some\nhelp unwinding! Haha!"
+                            ],
+                            "_original": "まっ、待ちなさい！\nせ、先生、すっごく癒されたくなっちゃったな！ハハッ！"
                         },
                         {
                             "code": 101,
@@ -1829,22 +1793,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっと、おこづかいはいくらだい？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "先生、蓄えはあるからさ、すぐにでもお願いしたいなっ！"
-                            ]
+                                "Um, how much allowance are we talking? I've got some money\nsaved up, so I'd like to take you up on that right now!"
+                            ],
+                            "_original": "えっと、おこづかいはいくらだい？\n先生、蓄えはあるからさ、すぐにでもお願いしたいなっ！"
                         },
                         {
                             "code": 101,
@@ -1854,15 +1813,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあこれで…♡"
-                            ]
+                                "Okay, how about this much...?♡"
+                            ],
+                            "_original": "じゃあこれで…♡"
                         },
                         {
                             "code": 401,
@@ -1879,15 +1840,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もちろん、大丈夫だよっ！"
-                            ]
+                                "Of course, that's fine!"
+                            ],
+                            "_original": "もちろん、大丈夫だよっ！"
                         },
                         {
                             "code": 101,
@@ -1897,29 +1860,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ先生、疲れてるなら"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "チンポ出してそのまま座っててよ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私が癒してあげるからさ♡"
-                            ]
+                                "Well, Sensei, if you're tired, just pull out your cock and\nstay right there♡ I'll help you unwind♡"
+                            ],
+                            "_original": "じゃあ先生、疲れてるなら\nチンポ出してそのまま座っててよ♡\n私が癒してあげるからさ♡"
                         },
                         {
                             "code": 401,
@@ -1936,15 +1887,17 @@
                                 0,
                                 0,
                                 2,
-                                "教師"
-                            ]
+                                "Teacher"
+                            ],
+                            "_original": "教師"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よ、よろしくね！"
-                            ]
+                                "Th-thanks!"
+                            ],
+                            "_original": "よ、よろしくね！"
                         },
                         {
                             "code": 117,

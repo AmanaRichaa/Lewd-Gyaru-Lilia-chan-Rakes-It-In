@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "美術室",
+    "displayName": "Art Room",
     "encounterList": [],
     "encounterStep": 30,
     "height": 13,
@@ -1327,15 +1327,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ねぇ、立って何してんの？　\\F[h_001]"
-                            ]
+                                "Hey, what're you doing standing there?\\F[h_001]"
+                            ],
+                            "_original": "ねぇ、立って何してんの？　\\F[h_001]"
                         },
                         {
                             "code": 205,
@@ -1390,22 +1392,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いや…次に描く絵が思い浮かばなくてね。"
-                            ]
+                                "Hm? Well... I can't think of what to paint next."
+                            ],
+                            "_original": "ん？\nいや…次に描く絵が思い浮かばなくてね。"
                         },
                         {
                             "code": 101,
@@ -1415,22 +1412,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "椅子に座ってて思い浮かばないなら"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "立ってキャンパスを見て考えようかと思ったんだ…。"
-                            ]
+                                "Nothing came to me while I was sitting, so I thought I'd\nstand up and look at the canvas while I think..."
+                            ],
+                            "_original": "椅子に座ってて思い浮かばないなら\n立ってキャンパスを見て考えようかと思ったんだ…。"
                         },
                         {
                             "code": 101,
@@ -1440,15 +1432,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へ～、そうなんだ…。　\\F[h_004]"
-                            ]
+                                "Ohhh～, I see...\\F[h_004]"
+                            ],
+                            "_original": "へ～、そうなんだ…。　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -1458,29 +1452,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いつも似たような絵になるから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どうしようか考えてたんだけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "何も思い浮かばなくてね…。"
-                            ]
+                                "My paintings always end up looking alike, so I've been\ntrying to figure out what to do, but nothing comes to\nmind..."
+                            ],
+                            "_original": "いつも似たような絵になるから、\nどうしようか考えてたんだけど、\n何も思い浮かばなくてね…。"
                         },
                         {
                             "code": 101,
@@ -1490,22 +1472,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まいったな…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…刺激が足りてないのかな？"
-                            ]
+                                "I'm really stuck... ...Maybe I'm not getting enough\nstimulation?"
+                            ],
+                            "_original": "まいったな…。\n…刺激が足りてないのかな？"
                         },
                         {
                             "code": 101,
@@ -1515,15 +1492,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へぇ？刺激が足らないの？　\\F[h_004]"
-                            ]
+                                "Oh? Not enough stimulation?\\F[h_004]"
+                            ],
+                            "_original": "へぇ？刺激が足らないの？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -1533,15 +1512,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ…こういうのはどう？　\\F[h_001]"
-                            ]
+                                "Then... how about this?\\F[h_001]"
+                            ],
+                            "_original": "じゃあ…こういうのはどう？　\\F[h_001]"
                         },
                         {
                             "code": 250,
@@ -1570,15 +1551,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "にひっ♡おっぱい♡　\\F[h_ha_003]"
-                            ]
+                                "Heh-heh♡ Boobs♡\\F[h_ha_003]"
+                            ],
+                            "_original": "にひっ♡おっぱい♡　\\F[h_ha_003]"
                         },
                         {
                             "code": 101,
@@ -1588,15 +1571,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっほぉっ！？"
-                            ]
+                                "Whoa-ho?!"
+                            ],
+                            "_original": "おっほぉっ！？"
                         },
                         {
                             "code": 101,
@@ -1606,22 +1591,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もっとつよ～い刺激欲しかったら～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おこづかい、たくさんくれたらしてあげるんだけどな～♡"
-                            ]
+                                "If you want some reeeal stimulation～♡ I could give you some\nif you gave me a big enough allowance～♡"
+                            ],
+                            "_original": "もっとつよ～い刺激欲しかったら～♡\nおこづかい、たくさんくれたらしてあげるんだけどな～♡"
                         },
                         {
                             "code": 401,
@@ -1707,22 +1687,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なんだってぇっ！？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃっ、じゃあこれで…どうかな？"
-                            ]
+                                "Whaaat?! Th-then... how about this much?"
+                            ],
+                            "_original": "なんだってぇっ！？\nじゃっ、じゃあこれで…どうかな？"
                         },
                         {
                             "code": 101,
@@ -1732,22 +1707,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あはっ♡焦りすぎでしょ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いいよ～それで～♡"
-                            ]
+                                "Aha♡ Slow down, will you?♡ That'll do～♡"
+                            ],
+                            "_original": "あはっ♡焦りすぎでしょ♡\nいいよ～それで～♡"
                         },
                         {
                             "code": 401,
@@ -1764,29 +1734,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ありがとうっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃっ、じゃあ、これもっ！着てくれないかな！？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "絵の刺激にもなりそうだからさっ！"
-                            ]
+                                "Thank you! Th-then, this too! Could you put it on?! It might\nprovide some stimulation for my painting, too!"
+                            ],
+                            "_original": "ありがとうっ！\nじゃっ、じゃあ、これもっ！着てくれないかな！？\n絵の刺激にもなりそうだからさっ！"
                         },
                         {
                             "code": 101,
@@ -1796,15 +1754,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んえ゛っ！？"
-                            ]
+                                "Hweh?!"
+                            ],
+                            "_original": "んえ゛っ！？"
                         },
                         {
                             "code": 401,
@@ -1927,29 +1887,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本当にありがとうっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "君のおかげで"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "良い絵が描けそうだよ～！"
-                            ]
+                                "Thank you so much! Thanks to you, I think I can paint\nsomething good now～!"
+                            ],
+                            "_original": "本当にありがとうっ！\n君のおかげで\n良い絵が描けそうだよ～！"
                         },
                         {
                             "code": 101,
@@ -1959,22 +1907,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あと、これ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おこづかいね！"
-                            ]
+                                "Oh, and here! Your allowance!"
+                            ],
+                            "_original": "あと、これ！\nおこづかいね！"
                         },
                         {
                             "code": 230,
@@ -2019,8 +1962,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\$25000\\円のおこづかいをもらった！"
-                            ]
+                                "You got \\$25000\\\\ yen in allowance!"
+                            ],
+                            "_original": "\\$25000\\円のおこづかいをもらった！"
                         },
                         {
                             "code": 230,
@@ -2068,22 +2012,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よーしっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「ど」がつくほど、えっろいヌード描くぞーっ！"
-                            ]
+                                "All right! I'm gonna paint a sexy nude, with a capital S!"
+                            ],
+                            "_original": "よーしっ！\n「ど」がつくほど、えっろいヌード描くぞーっ！"
                         },
                         {
                             "code": 101,
@@ -2093,15 +2032,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それは良かったけど…リリアをモデルにしないでよ♡"
-                            ]
+                                "Glad to hear it, but... don't use me as your model, okay?♡"
+                            ],
+                            "_original": "それは良かったけど…リリアをモデルにしないでよ♡"
                         },
                         {
                             "code": 401,
@@ -2177,29 +2118,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えーっと…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ピンク髪はあからさますぎるから…うーん。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…金髪にするか！"
-                            ]
+                                "Um... Pink hair would be way too obvious, so... hmm. ...I'll\nmake her blonde!"
+                            ],
+                            "_original": "えーっと…\nピンク髪はあからさますぎるから…うーん。\n…金髪にするか！"
                         },
                         {
                             "code": 101,
@@ -2209,22 +2138,17 @@
                                 0,
                                 0,
                                 2,
-                                "美術部員"
-                            ]
+                                "Art Club Member"
+                            ],
+                            "_original": "美術部員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あとはリリア君のどえっちな裸体にして…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…うんうん！いいんじゃないかなっ！"
-                            ]
+                                "Then I'll give her Lilia-kun's smoking-hot naked body...\n...Mm-hmm! I think that'll work!"
+                            ],
+                            "_original": "あとはリリア君のどえっちな裸体にして…。\n…うんうん！いいんじゃないかなっ！"
                         },
                         {
                             "code": 101,
@@ -2234,22 +2158,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はわわわっ…。やばやばじゃん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "リリアのえっちな裸体みんなに見られちゃうじゃん…。"
-                            ]
+                                "W-w-whoa... That's, like, so not good... Everyone's gonna\nsee my sexy naked body..."
+                            ],
+                            "_original": "はわわわっ…。やばやばじゃん…。\nリリアのえっちな裸体みんなに見られちゃうじゃん…。"
                         },
                         {
                             "code": 401,
@@ -2273,22 +2192,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お゛っ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "想像したらおまんこ濡れてきたぁ…♡"
-                            ]
+                                "Nghh♡ Just picturing it is making my pussy wet...♡"
+                            ],
+                            "_original": "お゛っ♡\n想像したらおまんこ濡れてきたぁ…♡"
                         },
                         {
                             "code": 401,

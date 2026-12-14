@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "生活指導室",
+    "displayName": "Guidance Office",
     "encounterList": [],
     "encounterStep": 30,
     "height": 12,
@@ -1310,22 +1310,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "問題児が自らここに来るとはな…。"
-                            ]
+                                "Oh! Didn't expect my troublemaker to come here of her own\naccord..."
+                            ],
+                            "_original": "おっ！\n問題児が自らここに来るとはな…。"
                         },
                         {
                             "code": 101,
@@ -1335,15 +1330,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっほ～♡　\\F[h_001]"
-                            ]
+                                "Heyyy～♡\\F[h_001]"
+                            ],
+                            "_original": "やっほ～♡　\\F[h_001]"
                         },
                         {
                             "code": 101,
@@ -1353,22 +1350,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…相変わらずあいさつが軽いな。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それで…なんのようだ？"
-                            ]
+                                "...Casual as ever, I see. So... what do you want?"
+                            ],
+                            "_original": "…相変わらずあいさつが軽いな。\nそれで…なんのようだ？"
                         },
                         {
                             "code": 101,
@@ -1378,22 +1370,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いつもお世話になってるから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お礼も兼ねて来たんだけど～♡　\\F[h_003]"
-                            ]
+                                "You're always looking out for me, so I figured I'd stop by\nand thank you～♡\\F[h_003]"
+                            ],
+                            "_original": "いつもお世話になってるから\nお礼も兼ねて来たんだけど～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1403,29 +1390,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…不安になるな。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "続きを聞かなきゃいかんのだろうけど…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それで…なんだ？"
-                            ]
+                                "...That makes me nervous. Suppose I'd better hear you out,\nthough... So... what is it?"
+                            ],
+                            "_original": "…不安になるな。\n続きを聞かなきゃいかんのだろうけど…。\nそれで…なんだ？"
                         },
                         {
                             "code": 101,
@@ -1435,22 +1410,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "良かったら～、おこづかいくれたら～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "エッチなことしてあげようと思って～♡　\\F[h_003]"
-                            ]
+                                "Sooo, if you're up for it～ and you give me a little\nallowance～ I could do something naughty for you～♡\\F[h_003]"
+                            ],
+                            "_original": "良かったら～、おこづかいくれたら～\nエッチなことしてあげようと思って～♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1460,29 +1430,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…おおん？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "生活指導部長である俺に対して"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんなこと言っていいと思っているのか！"
-                            ]
+                                "...Huh? You think you can say something like that to me, the\nHead of Guidance?!"
+                            ],
+                            "_original": "…おおん？\n生活指導部長である俺に対して\nそんなこと言っていいと思っているのか！"
                         },
                         {
                             "code": 101,
@@ -1492,22 +1450,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あちゃ～…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "怒られちった…。　\\F[h_006]"
-                            ]
+                                "Oopsie～... I got told off...\\F[h_006]"
+                            ],
+                            "_original": "あちゃ～…。\n怒られちった…。　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -1517,22 +1470,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いつもお世話になってるから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お礼したかったのに～♡　\\F[h_002]"
-                            ]
+                                "But you're always looking out for me. I just wanted to thank\nyou～♡\\F[h_002]"
+                            ],
+                            "_original": "いつもお世話になってるから\nお礼したかったのに～♡　\\F[h_002]"
                         },
                         {
                             "code": 230,
@@ -1549,15 +1497,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……で、いくらだ？"
-                            ]
+                                "...So, how much?"
+                            ],
+                            "_original": "……で、いくらだ？"
                         },
                         {
                             "code": 101,
@@ -1567,15 +1517,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んへっ？　\\F[h_004]"
-                            ]
+                                "Huh?\\F[h_004]"
+                            ],
+                            "_original": "んへっ？　\\F[h_004]"
                         },
                         {
                             "code": 230,
@@ -1592,22 +1544,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いやだから…、いくらだ？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おこづかいは…。"
-                            ]
+                                "I said... how much? For your allowance..."
+                            ],
+                            "_original": "いやだから…、いくらだ？\nおこづかいは…。"
                         },
                         {
                             "code": 101,
@@ -1617,29 +1564,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んんっ!"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…生徒からのお礼を"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "大切にしない訳にはいかないからな。"
-                            ]
+                                "Ahem! ...Can't go brushing off a student's gesture of\nthanks, after all."
+                            ],
+                            "_original": "んんっ!\n…生徒からのお礼を\n大切にしない訳にはいかないからな。"
                         },
                         {
                             "code": 101,
@@ -1649,15 +1584,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そう！大事な生徒だからな！"
-                            ]
+                                "...That's right! You're an important student of mine!"
+                            ],
+                            "_original": "…そう！大事な生徒だからな！"
                         },
                         {
                             "code": 101,
@@ -1667,22 +1604,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えへへ～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "大事な生徒とか言われちゃうと照れちゃうじゃんっ♡　\\F[h_003]"
-                            ]
+                                "Hehe～♡ You're gonna make me blush calling me an important\nstudent and all♡\\F[h_003]"
+                            ],
+                            "_original": "えへへ～♡\n大事な生徒とか言われちゃうと照れちゃうじゃんっ♡　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1692,22 +1624,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なら～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "これで…どう？　\\F[h_003]"
-                            ]
+                                "In that case～♡ How about... this much?\\F[h_003]"
+                            ],
+                            "_original": "なら～♡\nこれで…どう？　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -1717,15 +1644,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…おう！それで問題ない。"
-                            ]
+                                "...Yeah! That works."
+                            ],
+                            "_original": "…おう！それで問題ない。"
                         },
                         {
                             "code": 101,
@@ -1735,22 +1664,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあリリア、他のやつに邪魔されないように"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "鍵かけてからヤるか！"
-                            ]
+                                "All right, Lilia, let's lock the door so nobody interrupts\nus, then get down to it!"
+                            ],
+                            "_original": "じゃあリリア、他のやつに邪魔されないように\n鍵かけてからヤるか！"
                         },
                         {
                             "code": 101,
@@ -1760,22 +1684,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふふふっ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "せんせ～のちんぽ、どんなんか楽しみ～♡　\\F[h_003]"
-                            ]
+                                "Fufufu♡ Can't wait to see what your cock looks like,\nSensei～♡\\F[h_003]"
+                            ],
+                            "_original": "ふふふっ♡\nせんせ～のちんぽ、どんなんか楽しみ～♡　\\F[h_003]"
                         },
                         {
                             "code": 230,
@@ -1906,22 +1825,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア…大丈夫か？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとヤりすぎちまった。悪いな。"
-                            ]
+                                "Lilia... you okay? I got a little carried away. Sorry about\nthat."
+                            ],
+                            "_original": "リリア…大丈夫か？\nちょっとヤりすぎちまった。悪いな。"
                         },
                         {
                             "code": 101,
@@ -1931,22 +1845,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本当だよ～。びっくりした～…っ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごいがっつくんだもんっ♡　\\F[h_006]"
-                            ]
+                                "You sure did～. You really caught me off guard... You went at\nit like you couldn't get enough♡\\F[h_006]"
+                            ],
+                            "_original": "本当だよ～。びっくりした～…っ。\nすっごいがっつくんだもんっ♡　\\F[h_006]"
                         },
                         {
                             "code": 101,
@@ -1956,22 +1865,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それだけお前がいい女ってことだなっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ははっ！"
-                            ]
+                                "Just goes to show what a catch you are! Ha!"
+                            ],
+                            "_original": "それだけお前がいい女ってことだなっ！\nははっ！"
                         },
                         {
                             "code": 101,
@@ -1981,15 +1885,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "む～っ♡　\\F[h_005]"
-                            ]
+                                "Hmph～♡\\F[h_005]"
+                            ],
+                            "_original": "む～っ♡　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -1999,29 +1905,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まあまあ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "俺もヤりすぎちまったと思ってるし"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "穴埋めすっから、機嫌なおせよ。"
-                            ]
+                                "All right, all right! I know I went too far. I'll make it up\nto you, so quit sulking."
+                            ],
+                            "_original": "まあまあ！\n俺もヤりすぎちまったと思ってるし\n穴埋めすっから、機嫌なおせよ。"
                         },
                         {
                             "code": 101,
@@ -2031,22 +1925,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほらっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今持ってるおっきな金、全部やるからよ！"
-                            ]
+                                "Here! You can have all the big bills I've got on me!"
+                            ],
+                            "_original": "ほらっ！\n今持ってるおっきな金、全部やるからよ！"
                         },
                         {
                             "code": 230,
@@ -2091,8 +1980,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\$53000\\円のおこづかいをもらった！"
-                            ]
+                                "You got \\$53000\\\\ yen in allowance!"
+                            ],
+                            "_original": "\\$53000\\円のおこづかいをもらった！"
                         },
                         {
                             "code": 230,
@@ -2109,15 +1999,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おお～♡太っ腹っ♡　\\F[h_004]"
-                            ]
+                                "Whoa～♡ That's big of you♡\\F[h_004]"
+                            ],
+                            "_original": "おお～♡太っ腹っ♡　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -2127,22 +2019,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はっはっはっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "俺の腹はたしかに太っ腹だなっ！"
-                            ]
+                                "Hahaha! My gut sure is big, I'll give you that!"
+                            ],
+                            "_original": "はっはっはっ！\n俺の腹はたしかに太っ腹だなっ！"
                         },
                         {
                             "code": 101,
@@ -2152,29 +2039,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まあ、また頼むときは"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "次もちゃんとおこづかい多めにすっから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "次もよろしくな～！"
-                            ]
+                                "Well, next time I ask, I'll make sure you get a little extra\nallowance again. I'm counting on you～!"
+                            ],
+                            "_original": "まあ、また頼むときは\n次もちゃんとおこづかい多めにすっから、\n次もよろしくな～！"
                         },
                         {
                             "code": 101,
@@ -2184,15 +2059,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "や～んっ♡せんせ～大好きっ♡"
-                            ]
+                                "Aww～♡ I love you, Sensei～♡"
+                            ],
+                            "_original": "や～んっ♡せんせ～大好きっ♡"
                         },
                         {
                             "code": 401,
@@ -2209,22 +2086,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "またよろしくね～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ばいば～い♡　\\F[h_001]"
-                            ]
+                                "See you next time～♡ Bye-byeee♡\\F[h_001]"
+                            ],
+                            "_original": "またよろしくね～♡\nばいば～い♡　\\F[h_001]"
                         },
                         {
                             "code": 123,
@@ -2293,22 +2165,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なんだ、リリア？"
-                            ]
+                                "Oh! What's up, Lilia?"
+                            ],
+                            "_original": "おっ！\nなんだ、リリア？"
                         },
                         {
                             "code": 101,
@@ -2318,22 +2185,17 @@
                                 0,
                                 0,
                                 2,
-                                "生活指導部長"
-                            ]
+                                "Head of Guidance"
+                            ],
+                            "_original": "生活指導部長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今日はもう、何もでねーぞ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "はっはっはっ！"
-                            ]
+                                "You're not getting anything else outta me today! Hahaha!"
+                            ],
+                            "_original": "今日はもう、何もでねーぞ！\nはっはっはっ！"
                         },
                         {
                             "code": 101,
@@ -2343,15 +2205,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もうっ♡ただ声かけただけだよ～♡ \\F[h_002]"
-                            ]
+                                "Oh, come on♡ I was just saying hi～♡ \\F[h_002]"
+                            ],
+                            "_original": "もうっ♡ただ声かけただけだよ～♡ \\F[h_002]"
                         },
                         {
                             "code": 101,
@@ -2361,15 +2225,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっち～♡　\\F[h_003]"
-                            ]
+                                "You perv～♡\\F[h_003]"
+                            ],
+                            "_original": "えっち～♡　\\F[h_003]"
                         },
                         {
                             "code": 0,

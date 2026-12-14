@@ -5153,15 +5153,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子生徒"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なに飲む？"
-                            ]
+                                "What do you want to drink?"
+                            ],
+                            "_original": "なに飲む？"
                         },
                         {
                             "code": 101,
@@ -5171,15 +5173,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
+                                "Hmm～..."
+                            ],
+                            "_original": "う～ん…。"
                         },
                         {
                             "code": 101,
@@ -5189,15 +5193,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "炭酸もいいけど…何にしようかな。"
-                            ]
+                                "Soda sounds good, but... what should I get?"
+                            ],
+                            "_original": "炭酸もいいけど…何にしようかな。"
                         },
                         {
                             "code": 0,
@@ -5267,15 +5273,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子生徒"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なに飲む？"
-                            ]
+                                "What do you want to drink?"
+                            ],
+                            "_original": "なに飲む？"
                         },
                         {
                             "code": 101,
@@ -5285,15 +5293,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
+                                "Hmm～..."
+                            ],
+                            "_original": "う～ん…。"
                         },
                         {
                             "code": 101,
@@ -5303,15 +5313,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "炭酸もいいけど…何にしようかな。"
-                            ]
+                                "Soda sounds good, but... what should I get?"
+                            ],
+                            "_original": "炭酸もいいけど…何にしようかな。"
                         },
                         {
                             "code": 0,
@@ -5381,15 +5393,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん？なに？"
-                            ]
+                                "Hm? What's up?"
+                            ],
+                            "_original": "ん？なに？"
                         },
                         {
                             "code": 101,
@@ -5399,15 +5413,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今、一緒に帰る友達を待ってるの。"
-                            ]
+                                "I'm waiting for a friend so we can walk home together."
+                            ],
+                            "_original": "今、一緒に帰る友達を待ってるの。"
                         },
                         {
                             "code": 0,
@@ -5484,8 +5500,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "授業後―"
-                            ]
+                                "After class―"
+                            ],
+                            "_original": "授業後―"
                         },
                         {
                             "code": 230,
@@ -5623,22 +5640,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっぱり、好きなブランドの服とバッグ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ほしいよ～っ！　\\F[h_006_sl]"
-                            ]
+                                "Ugh, I really do want those clothes and that bag from my\nfavorite brand! I want 'em so bad～!\\F[h_006_sl]"
+                            ],
+                            "_original": "やっぱり、好きなブランドの服とバッグ！\nほしいよ～っ！　\\F[h_006_sl]"
                         },
                         {
                             "code": 230,
@@ -5655,22 +5667,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そうだ！　\\F[h_004_sl]"
-                            ]
+                                "...Oh! I know!\\F[h_004_sl]"
+                            ],
+                            "_original": "…あっ！\nそうだ！　\\F[h_004_sl]"
                         },
                         {
                             "code": 101,
@@ -5680,22 +5687,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今、教室に残っている人とかから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっちなことして、おこづかいもらえばい～じゃん…。"
-                            ]
+                                "I could do some naughty stuff with whoever's still hanging\naround the classrooms and get some allowance from them..."
+                            ],
+                            "_original": "今、教室に残っている人とかから\nえっちなことして、おこづかいもらえばい～じゃん…。"
                         },
                         {
                             "code": 401,
@@ -5712,15 +5714,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア、あったまい～っ♡　\\F[h_003_sl]"
-                            ]
+                                "Lilia's sooo smart～♡\\F[h_003_sl]"
+                            ],
+                            "_original": "リリア、あったまい～っ♡　\\F[h_003_sl]"
                         },
                         {
                             "code": 101,
@@ -5730,22 +5734,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ついでにお世話になってる人にも"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっちに誘ってみよ～♡　\\F[h_003_sl]"
-                            ]
+                                "While I'm at it, I could ask the people who are always\nlooking out for me if they're up for some naughty fun too～♡\\F[h_003_sl]"
+                            ],
+                            "_original": "ついでにお世話になってる人にも\nえっちに誘ってみよ～♡　\\F[h_003_sl]"
                         },
                         {
                             "code": 230,
@@ -5762,29 +5761,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ…♡はぁ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "みんなのちんぽ…でっかいんかな？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "気になる～…♡　\\F[h_006_sl]"
-                            ]
+                                "Hah...♡ Hah...♡ I wonder if they've all got big dicks... Now\nI'm curious～...♡\\F[h_006_sl]"
+                            ],
+                            "_original": "はぁ…♡はぁ…♡\nみんなのちんぽ…でっかいんかな？\n気になる～…♡　\\F[h_006_sl]"
                         },
                         {
                             "code": 230,
@@ -5801,15 +5788,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "さっそくいってみよ～♡　\\F[h_001_sl]"
-                            ]
+                                "Let's go give it a try right now～♡\\F[h_001_sl]"
+                            ],
+                            "_original": "さっそくいってみよ～♡　\\F[h_001_sl]"
                         },
                         {
                             "code": 123,
@@ -5938,15 +5927,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…まだ帰るには早いかな～。"
-                            ]
+                                "...Maybe it's still a little early to head home～."
+                            ],
+                            "_original": "…まだ帰るには早いかな～。"
                         },
                         {
                             "code": 401,
@@ -5963,15 +5954,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おこづかいも足りないし～、もっとさがしてみよ～♡"
-                            ]
+                                "I'm still short on allowance, so let's keep looking～♡"
+                            ],
+                            "_original": "おこづかいも足りないし～、もっとさがしてみよ～♡"
                         },
                         {
                             "code": 401,
@@ -6070,22 +6063,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょ～っと足りないかもだけど～、どうしよっかな～？"
-                            ]
+                                "Hmm～... I might be a liiittle short, but～ what should I do～?"
+                            ],
+                            "_original": "う～ん…。\nちょ～っと足りないかもだけど～、どうしよっかな～？"
                         },
                         {
                             "code": 401,
@@ -6099,13 +6087,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ探そ～♡"
+                                    "Head home♡",
+                                    "Keep looking～♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ探そ～♡"
                             ]
                         },
                         {
@@ -6124,15 +6116,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll head home for today～♡"
+                            ],
+                            "_original": "今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -6174,22 +6168,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まだエッチなことしたいし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "やっぱりもうちょっと探してみよ～♡"
-                            ]
+                                "I still wanna do some naughty stuff～ Guess I'll look around\na little more after all～♡"
+                            ],
+                            "_original": "まだエッチなことしたいし～\nやっぱりもうちょっと探してみよ～♡"
                         },
                         {
                             "code": 401,
@@ -6298,22 +6287,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう十分おこづかいたまったし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっちなこといっぱいできて満足かな～♡"
-                            ]
+                                "I've saved up enough allowance～ And I got to do loads of\nnaughty stuff, so I'm pretty satisfied～♡"
+                            ],
+                            "_original": "もう十分おこづかいたまったし～\nえっちなこといっぱいできて満足かな～♡"
                         },
                         {
                             "code": 401,
@@ -6330,22 +6314,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう、エッチなことできる相手もいなさそうだし"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "帰ろうかな～♡"
-                            ]
+                                "Looks like there's no one else to get naughty with, so maybe\nI'll head home～♡"
+                            ],
+                            "_original": "もう、エッチなことできる相手もいなさそうだし\n帰ろうかな～♡"
                         },
                         {
                             "code": 401,
@@ -6359,13 +6338,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ帰らない♡"
+                                    "Go home♡",
+                                    "Don't go home yet♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ帰らない♡"
                             ]
                         },
                         {
@@ -6384,15 +6367,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "じゃあ今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll call it a day and head home～♡"
+                            ],
+                            "_original": "じゃあ今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -6434,22 +6419,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "もうちょっとだけ残ろうかな～♡"
-                            ]
+                                "Hmm～... Maybe I'll stick around just a little longer～♡"
+                            ],
+                            "_original": "う～ん…。\nもうちょっとだけ残ろうかな～♡"
                         },
                         {
                             "code": 401,
@@ -6567,15 +6547,17 @@
                                 0,
                                 0,
                                 2,
-                                "友人1"
-                            ]
+                                "Friend 1"
+                            ],
+                            "_original": "友人1"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア～、どうしたの？"
-                            ]
+                                "Lilia～, what's up?"
+                            ],
+                            "_original": "リリア～、どうしたの？"
                         },
                         {
                             "code": 101,
@@ -6592,21 +6574,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "回想部屋に行きますか？"
-                            ]
+                                "Go to the Reminiscence Room?"
+                            ],
+                            "_original": "回想部屋に行きますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -6720,15 +6707,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…まだ帰るには早いかな～。"
-                            ]
+                                "...Maybe it's still a little early to head home～."
+                            ],
+                            "_original": "…まだ帰るには早いかな～。"
                         },
                         {
                             "code": 401,
@@ -6745,15 +6734,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おこづかいも足りないし～、もっとさがしてみよ～♡"
-                            ]
+                                "I'm still short on allowance, so let's keep looking～♡"
+                            ],
+                            "_original": "おこづかいも足りないし～、もっとさがしてみよ～♡"
                         },
                         {
                             "code": 401,
@@ -6852,22 +6843,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょ～っと足りないかもだけど～、どうしよっかな～？"
-                            ]
+                                "Hmm～... I might be a liiittle short, but～ what should I do～?"
+                            ],
+                            "_original": "う～ん…。\nちょ～っと足りないかもだけど～、どうしよっかな～？"
                         },
                         {
                             "code": 401,
@@ -6881,13 +6867,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ探そ～♡"
+                                    "Head home♡",
+                                    "Keep looking～♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ探そ～♡"
                             ]
                         },
                         {
@@ -6906,15 +6896,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll head home for today～♡"
+                            ],
+                            "_original": "今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -6956,22 +6948,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まだエッチなことしたいし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "やっぱりもうちょっと探してみよ～♡"
-                            ]
+                                "I still wanna do some naughty stuff～ Guess I'll look around\na little more after all～♡"
+                            ],
+                            "_original": "まだエッチなことしたいし～\nやっぱりもうちょっと探してみよ～♡"
                         },
                         {
                             "code": 401,
@@ -7080,22 +7067,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう十分おこづかいたまったし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっちなこといっぱいできて満足かな～♡"
-                            ]
+                                "I've saved up enough allowance～ And I got to do loads of\nnaughty stuff, so I'm pretty satisfied～♡"
+                            ],
+                            "_original": "もう十分おこづかいたまったし～\nえっちなこといっぱいできて満足かな～♡"
                         },
                         {
                             "code": 401,
@@ -7112,22 +7094,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう、エッチなことできる相手もいなさそうだし"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "帰ろうかな～♡"
-                            ]
+                                "Looks like there's no one else to get naughty with, so maybe\nI'll head home～♡"
+                            ],
+                            "_original": "もう、エッチなことできる相手もいなさそうだし\n帰ろうかな～♡"
                         },
                         {
                             "code": 401,
@@ -7141,13 +7118,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ帰らない♡"
+                                    "Go home♡",
+                                    "Don't go home yet♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ帰らない♡"
                             ]
                         },
                         {
@@ -7166,15 +7147,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "じゃあ今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll call it a day and head home～♡"
+                            ],
+                            "_original": "じゃあ今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -7216,22 +7199,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "もうちょっとだけ残ろうかな～♡"
-                            ]
+                                "Hmm～... Maybe I'll stick around just a little longer～♡"
+                            ],
+                            "_original": "う～ん…。\nもうちょっとだけ残ろうかな～♡"
                         },
                         {
                             "code": 401,
@@ -7350,15 +7328,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…まだ帰るには早いかな～。"
-                            ]
+                                "...Maybe it's still a little early to head home～."
+                            ],
+                            "_original": "…まだ帰るには早いかな～。"
                         },
                         {
                             "code": 401,
@@ -7375,15 +7355,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おこづかいも足りないし～、もっとさがしてみよ～♡"
-                            ]
+                                "I'm still short on allowance, so let's keep looking～♡"
+                            ],
+                            "_original": "おこづかいも足りないし～、もっとさがしてみよ～♡"
                         },
                         {
                             "code": 401,
@@ -7482,22 +7464,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょ～っと足りないかもだけど～、どうしよっかな～？"
-                            ]
+                                "Hmm～... I might be a liiittle short, but～ what should I do～?"
+                            ],
+                            "_original": "う～ん…。\nちょ～っと足りないかもだけど～、どうしよっかな～？"
                         },
                         {
                             "code": 401,
@@ -7511,13 +7488,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ探そ～♡"
+                                    "Head home♡",
+                                    "Keep looking～♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ探そ～♡"
                             ]
                         },
                         {
@@ -7536,15 +7517,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll head home for today～♡"
+                            ],
+                            "_original": "今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -7586,22 +7569,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まだエッチなことしたいし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "やっぱりもうちょっと探してみよ～♡"
-                            ]
+                                "I still wanna do some naughty stuff～ Guess I'll look around\na little more after all～♡"
+                            ],
+                            "_original": "まだエッチなことしたいし～\nやっぱりもうちょっと探してみよ～♡"
                         },
                         {
                             "code": 401,
@@ -7710,22 +7688,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう十分おこづかいたまったし～"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "えっちなこといっぱいできて満足かな～♡"
-                            ]
+                                "I've saved up enough allowance～ And I got to do loads of\nnaughty stuff, so I'm pretty satisfied～♡"
+                            ],
+                            "_original": "もう十分おこづかいたまったし～\nえっちなこといっぱいできて満足かな～♡"
                         },
                         {
                             "code": 401,
@@ -7742,22 +7715,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう、エッチなことできる相手もいなさそうだし"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "帰ろうかな～♡"
-                            ]
+                                "Looks like there's no one else to get naughty with, so maybe\nI'll head home～♡"
+                            ],
+                            "_original": "もう、エッチなことできる相手もいなさそうだし\n帰ろうかな～♡"
                         },
                         {
                             "code": 401,
@@ -7771,13 +7739,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "帰る♡",
-                                    "まだ帰らない♡"
+                                    "Go home♡",
+                                    "Don't go home yet♡"
                                 ],
                                 1,
                                 0,
                                 0,
                                 0
+                            ],
+                            "_original": [
+                                "帰る♡",
+                                "まだ帰らない♡"
                             ]
                         },
                         {
@@ -7796,15 +7768,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "じゃあ今日はもう帰ろ～っと♡"
-                            ]
+                                "Guess I'll call it a day and head home～♡"
+                            ],
+                            "_original": "じゃあ今日はもう帰ろ～っと♡"
                         },
                         {
                             "code": 401,
@@ -7846,22 +7820,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "う～ん…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "もうちょっとだけ残ろうかな～♡"
-                            ]
+                                "Hmm～... Maybe I'll stick around just a little longer～♡"
+                            ],
+                            "_original": "う～ん…。\nもうちょっとだけ残ろうかな～♡"
                         },
                         {
                             "code": 401,

@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "教室1-B",
+    "displayName": "Classroom 1-B",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2528,15 +2528,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あれ？もう帰るところ？　\\F[h_004]"
-                            ]
+                                "...Oh? Heading home already?\\F[h_004]"
+                            ],
+                            "_original": "…あれ？もう帰るところ？　\\F[h_004]"
                         },
                         {
                             "code": 205,
@@ -2591,28 +2593,205 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…へ？"
-                            ]
+                                "...Huh? Oh, yeah. I just finished my homework here, so I'm\nheading home."
+                            ],
+                            "_original": "…へ？\nああ、そうだよ。\n学校で宿題終わらせて帰るところなんだ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ああ、そうだよ。"
-                            ]
+                                "Aww～, you're leaving already～? Talk about bad timing～...\\F[h_006]"
+                            ],
+                            "_original": "え～、もう帰っちゃうの～。\nタイミングわる～…。　\\F[h_006]"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "学校で宿題終わらせて帰るところなんだ。"
+                                "...So you don't have much time, huh?\\F[h_002]"
+                            ],
+                            "_original": "…あんまり時間ない感じ？　\\F[h_002]"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Huh? Something tells me I'll be late if I let her stop\nme...)"
+                            ],
+                            "_original": "(ん？なんかこの子につかまったら遅くなりそうだぞ…。)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Ah! Y-Yeah, that's right! I don't have much time! I've got\nsomewhere to be after this!"
+                            ],
+                            "_original": "あっ！ああ、そうなんだ！\nちょっとあまり時間ないんだっ！\nこのあと、用事があってね！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "I see～... What a bummer...\\F[h_004]"
+                            ],
+                            "_original": "そっか～…。なえなえだね…。　\\F[h_004]"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "And here I was gonna do something naughty for you if you\ngave me a little allowance～♡ ...Too bad.\\F[h_002]"
+                            ],
+                            "_original": "せっかく、おこづかいくれたら\nエッチなことしてあげようと思ったのに～♡\n…残念。　\\F[h_002]"
+                        },
+                        {
+                            "code": 205,
+                            "indent": 0,
+                            "parameters": [
+                                0,
+                                {
+                                    "list": [
+                                        {
+                                            "code": 44,
+                                            "parameters": [
+                                                {
+                                                    "name": "Jump1",
+                                                    "volume": 90,
+                                                    "pitch": 100,
+                                                    "pan": 0
+                                                }
+                                            ],
+                                            "indent": null
+                                        },
+                                        {
+                                            "code": 14,
+                                            "parameters": [
+                                                0,
+                                                0
+                                            ],
+                                            "indent": null
+                                        },
+                                        {
+                                            "code": 0
+                                        }
+                                    ],
+                                    "repeat": false,
+                                    "skippable": false,
+                                    "wait": true
+                                }
+                            ]
+                        },
+                        {
+                            "code": 505,
+                            "indent": 0,
+                            "parameters": [
+                                {
+                                    "code": 44,
+                                    "parameters": [
+                                        {
+                                            "name": "Jump1",
+                                            "volume": 90,
+                                            "pitch": 100,
+                                            "pan": 0
+                                        }
+                                    ],
+                                    "indent": null
+                                }
+                            ]
+                        },
+                        {
+                            "code": 505,
+                            "indent": 0,
+                            "parameters": [
+                                {
+                                    "code": 14,
+                                    "parameters": [
+                                        0,
+                                        0
+                                    ],
+                                    "indent": null
+                                }
                             ]
                         },
                         {
@@ -2623,22 +2802,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え～、もう帰っちゃうの～。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "タイミングわる～…。　\\F[h_006]"
-                            ]
+                                "What?!"
+                            ],
+                            "_original": "えっ！？"
                         },
                         {
                             "code": 101,
@@ -2648,114 +2822,85 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あんまり時間ない感じ？　\\F[h_002]"
-                            ]
+                                "Well, since you're short on time, bye-byeee♡ \\F[h_001]"
+                            ],
+                            "_original": "じゃあ、時間ないみたいだし、\nばいば～い♡ \\F[h_001]"
                         },
                         {
-                            "code": 101,
+                            "code": 205,
                             "indent": 0,
                             "parameters": [
-                                "",
                                 0,
-                                0,
-                                2,
-                                "男子学生"
+                                {
+                                    "list": [
+                                        {
+                                            "code": 44,
+                                            "parameters": [
+                                                {
+                                                    "name": "Jump1",
+                                                    "volume": 90,
+                                                    "pitch": 100,
+                                                    "pan": 0
+                                                }
+                                            ],
+                                            "indent": null
+                                        },
+                                        {
+                                            "code": 14,
+                                            "parameters": [
+                                                0,
+                                                0
+                                            ],
+                                            "indent": null
+                                        },
+                                        {
+                                            "code": 0
+                                        }
+                                    ],
+                                    "repeat": false,
+                                    "skippable": false,
+                                    "wait": true
+                                }
                             ]
                         },
                         {
-                            "code": 401,
+                            "code": 505,
                             "indent": 0,
                             "parameters": [
-                                "(ん？なんかこの子につかまったら遅くなりそうだぞ…。)"
+                                {
+                                    "code": 44,
+                                    "parameters": [
+                                        {
+                                            "name": "Jump1",
+                                            "volume": 90,
+                                            "pitch": 100,
+                                            "pan": 0
+                                        }
+                                    ],
+                                    "indent": null
+                                }
                             ]
                         },
                         {
-                            "code": 101,
+                            "code": 505,
                             "indent": 0,
                             "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男子学生"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あっ！ああ、そうなんだ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとあまり時間ないんだっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "このあと、用事があってね！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そっか～…。なえなえだね…。　\\F[h_004]"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "せっかく、おこづかいくれたら"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "エッチなことしてあげようと思ったのに～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…残念。　\\F[h_002]"
+                                {
+                                    "code": 14,
+                                    "parameters": [
+                                        0,
+                                        0
+                                    ],
+                                    "indent": null
+                                }
                             ]
                         },
                         {
@@ -2835,15 +2980,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ！？"
-                            ]
+                                "W-Wait! Hold on! I've got time if it's only for a little\nbit!"
+                            ],
+                            "_original": "まっ！まって！\nちょっとっ！\nちょっとなら時間、大丈夫だからっ！"
                         },
                         {
                             "code": 101,
@@ -2853,160 +3000,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、時間ないみたいだし、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ばいば～い♡ \\F[h_001]"
-                            ]
-                        },
-                        {
-                            "code": 205,
-                            "indent": 0,
-                            "parameters": [
-                                0,
-                                {
-                                    "list": [
-                                        {
-                                            "code": 44,
-                                            "parameters": [
-                                                {
-                                                    "name": "Jump1",
-                                                    "volume": 90,
-                                                    "pitch": 100,
-                                                    "pan": 0
-                                                }
-                                            ],
-                                            "indent": null
-                                        },
-                                        {
-                                            "code": 14,
-                                            "parameters": [
-                                                0,
-                                                0
-                                            ],
-                                            "indent": null
-                                        },
-                                        {
-                                            "code": 0
-                                        }
-                                    ],
-                                    "repeat": false,
-                                    "skippable": false,
-                                    "wait": true
-                                }
-                            ]
-                        },
-                        {
-                            "code": 505,
-                            "indent": 0,
-                            "parameters": [
-                                {
-                                    "code": 44,
-                                    "parameters": [
-                                        {
-                                            "name": "Jump1",
-                                            "volume": 90,
-                                            "pitch": 100,
-                                            "pan": 0
-                                        }
-                                    ],
-                                    "indent": null
-                                }
-                            ]
-                        },
-                        {
-                            "code": 505,
-                            "indent": 0,
-                            "parameters": [
-                                {
-                                    "code": 14,
-                                    "parameters": [
-                                        0,
-                                        0
-                                    ],
-                                    "indent": null
-                                }
-                            ]
-                        },
-                        {
-                            "code": 205,
-                            "indent": 0,
-                            "parameters": [
-                                0,
-                                {
-                                    "list": [
-                                        {
-                                            "code": 44,
-                                            "parameters": [
-                                                {
-                                                    "name": "Jump1",
-                                                    "volume": 90,
-                                                    "pitch": 100,
-                                                    "pan": 0
-                                                }
-                                            ],
-                                            "indent": null
-                                        },
-                                        {
-                                            "code": 14,
-                                            "parameters": [
-                                                0,
-                                                0
-                                            ],
-                                            "indent": null
-                                        },
-                                        {
-                                            "code": 0
-                                        }
-                                    ],
-                                    "repeat": false,
-                                    "skippable": false,
-                                    "wait": true
-                                }
-                            ]
-                        },
-                        {
-                            "code": 505,
-                            "indent": 0,
-                            "parameters": [
-                                {
-                                    "code": 44,
-                                    "parameters": [
-                                        {
-                                            "name": "Jump1",
-                                            "volume": 90,
-                                            "pitch": 100,
-                                            "pan": 0
-                                        }
-                                    ],
-                                    "indent": null
-                                }
-                            ]
-                        },
-                        {
-                            "code": 505,
-                            "indent": 0,
-                            "parameters": [
-                                {
-                                    "code": 14,
-                                    "parameters": [
-                                        0,
-                                        0
-                                    ],
-                                    "indent": null
-                                }
-                            ]
+                                "...Huh? Really? You seemed like you were in a hurry,\nthough...\\F[h_004]"
+                            ],
+                            "_original": "…へ？そうなの？\n急いでた感じだったけど…。　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3016,29 +3020,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まっ！まって！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとなら時間、大丈夫だからっ！"
-                            ]
+                                "Uh...! Y-Yeah! I think I can spare a little time... really!"
+                            ],
+                            "_original": "うっ…！\nうんっ！ちょっとなら大丈夫そう…なんだ！"
                         },
                         {
                             "code": 101,
@@ -3048,22 +3040,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…へ？そうなの？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "急いでた感じだったけど…。　\\F[h_004]"
-                            ]
+                                "Then... wanna try it for just a bit?\\F[h_003]"
+                            ],
+                            "_original": "じゃあちょっとだけ…ためしてみる？　\\F[h_003]"
                         },
                         {
                             "code": 101,
@@ -3073,58 +3060,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うっ…！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "うんっ！ちょっとなら大丈夫そう…なんだ！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃあちょっとだけ…ためしてみる？　\\F[h_003]"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男子学生"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お、お願いっ！"
-                            ]
+                                "P-Please!"
+                            ],
+                            "_original": "お、お願いっ！"
                         },
                         {
                             "code": 250,
@@ -3259,29 +3205,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…わっ、わたしっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おっぱい触っていいよとは言ったけどっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "乳首こりこりしていいなんて言ってないからねっ！　\\F[h_005]"
-                            ]
+                                "...I-I said you could touch my boobs! I never said you could\nroll my nipples between your fingers!\\F[h_005]"
+                            ],
+                            "_original": "…わっ、わたしっ！\nおっぱい触っていいよとは言ったけどっ！\n乳首こりこりしていいなんて言ってないからねっ！　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3291,29 +3225,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごっ、ごめん。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "童貞、童貞って何度も言うから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっと…いらっときて…。"
-                            ]
+                                "S-Sorry. You kept calling me a virgin, over and over, and I\njust... got a little annoyed..."
+                            ],
+                            "_original": "ごっ、ごめん。\n童貞、童貞って何度も言うから\nちょっと…いらっときて…。"
                         },
                         {
                             "code": 101,
@@ -3323,22 +3245,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だめだよっ！急にさわっちゃあ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "乳首ってびんかんな場所なんだからねっ！　\\F[h_005]"
-                            ]
+                                "You can't just touch them out of nowhere! Nipples are\nsensitive, you know!\\F[h_005]"
+                            ],
+                            "_original": "だめだよっ！急にさわっちゃあ！\n乳首ってびんかんな場所なんだからねっ！　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3348,15 +3265,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いや…、君が敏感なだけじゃ…。"
-                            ]
+                                "Well... isn't it just that you're sensitive...?"
+                            ],
+                            "_original": "いや…、君が敏感なだけじゃ…。"
                         },
                         {
                             "code": 101,
@@ -3366,15 +3285,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なにっ？　\\F[h_005]"
-                            ]
+                                "What was that?\\F[h_005]"
+                            ],
+                            "_original": "なにっ？　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3384,15 +3305,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…い、いや別に。"
-                            ]
+                                "...N-Nothing."
+                            ],
+                            "_original": "…い、いや別に。"
                         },
                         {
                             "code": 230,
@@ -3478,29 +3401,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そっ、それでっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あっ…、あのっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "このあと続きもっ！"
-                            ]
+                                "S-So! Um... I-I mean! Can we keep going?!"
+                            ],
+                            "_original": "そっ、それでっ！\nあっ…、あのっ！\nこのあと続きもっ！"
                         },
                         {
                             "code": 101,
@@ -3510,22 +3421,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…へ？時間ないんでしょ？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "用事あるなら早く帰らなきゃ。　\\F[h_004]"
-                            ]
+                                "...Huh? Aren't you short on time? If you've got stuff to do,\nyou'd better get going. \\F[h_004]"
+                            ],
+                            "_original": "…へ？時間ないんでしょ？\n用事あるなら早く帰らなきゃ。　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3535,15 +3441,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え゛っ！？"
-                            ]
+                                "WHUH?!"
+                            ],
+                            "_original": "え゛っ！？"
                         },
                         {
                             "code": 101,
@@ -3553,15 +3461,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……あっ！？　\\F[h_004]"
-                            ]
+                                "......Oh!\\F[h_004]"
+                            ],
+                            "_original": "……あっ！？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3571,15 +3481,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まだリリア、おこづかいもらってないよっ！　\\F[h_005]"
-                            ]
+                                "I still haven't gotten my allowance!\\F[h_005]"
+                            ],
+                            "_original": "まだリリア、おこづかいもらってないよっ！　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3589,22 +3501,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え？…ああ、そうだね。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "……はい。"
-                            ]
+                                "Huh? ...Oh, right. ......Here."
+                            ],
+                            "_original": "え？…ああ、そうだね。\n……はい。"
                         },
                         {
                             "code": 230,
@@ -3649,8 +3556,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\$5000\\円のおこづかいをもらった！"
-                            ]
+                                "Got \\$5000\\\\ yen in allowance!"
+                            ],
+                            "_original": "\\$5000\\円のおこづかいをもらった！"
                         },
                         {
                             "code": 230,
@@ -3667,15 +3575,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "時間がないからって大事なこと忘れちゃダメだよっ！　\\F[h_005]"
-                            ]
+                                "Just 'cause you're in a hurry doesn't mean you can forget\nthe important stuff!\\F[h_005]"
+                            ],
+                            "_original": "時間がないからって大事なこと忘れちゃダメだよっ！　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3685,15 +3595,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それじゃあリリアはいくからねっ！　\\F[h_005]"
-                            ]
+                                "Okay, I'm off!\\F[h_005]"
+                            ],
+                            "_original": "それじゃあリリアはいくからねっ！　\\F[h_005]"
                         },
                         {
                             "code": 101,
@@ -3703,15 +3615,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……あっ。"
-                            ]
+                                "......Oh."
+                            ],
+                            "_original": "……あっ。"
                         },
                         {
                             "code": 205,
@@ -3811,15 +3725,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(なんで僕はっ！)"
-                            ]
+                                "(Why did I...!)"
+                            ],
+                            "_original": "(なんで僕はっ！)"
                         },
                         {
                             "code": 101,
@@ -3829,15 +3745,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…時間ないなんて言ってしまったんだっ！！)"
-                            ]
+                                "(...Why did I have to say I didn't have time?!)"
+                            ],
+                            "_original": "(…時間ないなんて言ってしまったんだっ！！)"
                         },
                         {
                             "code": 101,
@@ -3847,15 +3765,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子学生"
-                            ]
+                                "Male Student"
+                            ],
+                            "_original": "男子学生"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あああああっ！"
-                            ]
+                                "Aaaaaah!"
+                            ],
+                            "_original": "あああああっ！"
                         },
                         {
                             "code": 101,
@@ -3865,29 +3785,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…こ、こわっ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いきなり奇声あげて…。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おっ、おっぱい触れてそんなに嬉しかったのっ？　\\F[h_004]"
-                            ]
+                                "...C-creepy. What was that scream outta nowhere...? D-did\ntouching my boobs really make you that happy?\\F[h_004]"
+                            ],
+                            "_original": "…こ、こわっ。\nいきなり奇声あげて…。\nおっ、おっぱい触れてそんなに嬉しかったのっ？　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3897,15 +3805,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "次は…おこづかいあってもやってあげないとこ…。　\\F[h_004]"
-                            ]
+                                "Next time... I'm not doing it, even if you've got allowance\nmoney...\\F[h_004]"
+                            ],
+                            "_original": "次は…おこづかいあってもやってあげないとこ…。　\\F[h_004]"
                         },
                         {
                             "code": 101,
@@ -3915,15 +3825,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（やばやばだから…そっとここからでよう…。） \\F[h_006]"
-                            ]
+                                "(This is seriously sketchy... I'd better slip outta here...)\n\\F[h_006]"
+                            ],
+                            "_original": "（やばやばだから…そっとここからでよう…。） \\F[h_006]"
                         },
                         {
                             "code": 0,

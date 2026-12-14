@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "教室2-B",
+    "displayName": "Classroom 2-B",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2401,22 +2401,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっと、ごめんね。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今、急いでて。"
-                            ]
+                                "Um, sorry. I'm in a hurry right now."
+                            ],
+                            "_original": "えっと、ごめんね。\n今、急いでて。"
                         },
                         {
                             "code": 101,
@@ -2426,22 +2421,17 @@
                                 0,
                                 0,
                                 2,
-                                "女子生徒"
-                            ]
+                                "Female Student"
+                            ],
+                            "_original": "女子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "下で友達が待ってるから"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "急いで帰る準備しているの。"
-                            ]
+                                "My friend's waiting downstairs, so I'm trying to get my\nstuff together and head home."
+                            ],
+                            "_original": "下で友達が待ってるから\n急いで帰る準備しているの。"
                         },
                         {
                             "code": 0,
