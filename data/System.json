@@ -373,11 +373,11 @@
         "basic": [
             "Level",
             "Lv",
-            "ＨＰ",
             "HP",
-            "ＭＰ",
+            "HP",
             "MP",
-            "ＴＰ",
+            "MP",
+            "TP",
             "TP",
             "EXP",
             "EXP"
@@ -466,7 +466,7 @@
             "enemyLoss": "%1 lost %3 %2!",
             "enemyDrain": "Drained %3 %2 from %1!",
             "enemyNoDamage": "Couldn't damage %1!",
-            "enemyNoHit": "Miss!　Couldn't damage %1!",
+            "enemyNoHit": "Miss! Couldn't damage %1!",
             "evasion": "%1 dodged the attack!",
             "magicEvasion": "%1 nullified the spell!",
             "magicReflection": "%1 reflected the spell!",
