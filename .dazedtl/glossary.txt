@@ -9,6 +9,8 @@
 男子学生 (Male Student) - Reused speaker label for two distinct male students: (1) Classroom 1-B timid virgin (Map003, CE7), nervous and stuttering ("W-Wait!"), stung into petty revenge when mocked as a virgin, melodramatic afterward; (2) Nurse's Office buzz-cut sports student with a sprained ankle (Map009, CE9), downbeat casual jock who flips into flustered politeness ("Y-Yes, I love 'em!").
 男子生徒 (Male Student) - Reused speaker label for two distinct male students: (1) Library studious bespectacled exam-prep student (Map005, CE8), stiff, prim, bookish (calls Lilia リリア君), repressed closet pervert who turns intense during sex and deeply apologetic afterward; (2) 1F hallway student at the vending machine (Map011 E17/E18), one casual line.
 放送部員 (Broadcast Club Member) - Male student caught watching porn in the soundproof Broadcast Room (Map017, CE11). Blunt, crude, irritable guy-talk ("Damn it... ruining my precious jerk-off time"), easily baited by dirty talk, rough during sex, awestruck afterward.
+文芸部員 (Literature Club Member) - Male student in the Literature Club (Map038, Map040, CE14). Mild, polite, bookish register (uses 僕 and calls Lilia リリア君 -> "Lilia-kun") hiding an intense, bullying streak triggered by cute things and the revealing maid outfit, reverting to sheepish politeness afterward.
+演劇部員 (Drama Club Member) - Male student organizing props in the Drama Club (Map039, Map041, CE13). Casual, flustered guy-talk (uses 俺 and calls Lilia plain "Lilia"), secretly obsessed with bunny suits, defensively denies being a masochist, and tries to sniff Lilia's bunny suit and jerk off afterward.
 女子生徒 (Female Student) - Reused speaker label for four distinct female students: (1) Classroom 3-B student masturbating on a desk corner (Map010 E3), breathy moans shifting to clipped, mortified exasperation ("How many times are you gonna interrupt me?!") then bashful afterglow; (2) hurried girl in Classroom 2-B (Map002 E3) and two casual hallway girls (Map011 E17/E18, E19).
 図書委員 (Library Monitor) - Female student on desk duty in the Library (Map005 E4/E7). Prim, polite-sing-song authority ("Please keep it quiet in the library~") that crumbles into flustered, stammering, aroused denial ("I-I never said I got wet!").
 右の女子 (Girl on the Right) - Female student gossiping loudly in Classroom 1-A (Map004 E3/E5). Bubbly, chatty teen gossip.
@@ -33,6 +35,8 @@
 美術室 (Art Room) - School art room (Map018, Map035).
 図書室 (Library) - School library (Map005, Map032, Map024 E8).
 音楽室 (Music Room) - School music room (Map023).
+文芸部 (Literature Club) - School literature clubroom added in 1.01 DLC off the 3F side hallway (Map038, Map040).
+演劇部 (Drama Club) - School drama clubroom/storage room added in 1.01 DLC off the 3F side hallway (Map039, Map041).
 回想部屋 (Reminiscence Room) - Scene-replay hub accessed via Friend 1 on 1F (Map011 E22, Map024).
 角オナ (corner-humping) - Desk-corner masturbation referenced in Classroom 3-B (Map010 E3).
 なんだか物足りないエンド (Somehow Unsatisfied Ending) - Ending banner when Lilia earns enough for the outfit but not the bag (Map026 E2/P1).

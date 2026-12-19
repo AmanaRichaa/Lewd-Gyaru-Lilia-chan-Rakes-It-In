@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "文芸部",
+    "displayName": "Literature Club",
     "encounterList": [],
     "encounterStep": 30,
     "height": 12,
@@ -1184,14 +1184,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっほ～。　\\F[h_001]"
+                                "Heyyy～.\\F[h_001]"
                             ]
                         },
                         {
@@ -1202,21 +1202,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん？"
+                                "Hm?"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君は誰かな？"
+                                "Who might you be?"
                             ]
                         },
                         {
@@ -1227,14 +1227,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアだよ～♡　\\F[h_003]"
+                                "I'm Lilia～♡\\F[h_003]"
                             ]
                         },
                         {
@@ -1245,14 +1245,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっと、その…リリア君は何しに文芸部へ？"
+                                "Um, well... what brings you to the Literature Club, Lilia-kun?"
                             ]
                         },
                         {
@@ -1263,28 +1263,28 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっとね～、リリアにおこづかいくれる人がいたら"
+                                "Well～, if someone's willing to give me an allowance,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お礼にエッチなことしてあげようと思って"
+                                "I thought I'd do something naughty for them in return,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "誰かいないかな～って探してたんだけど～♡　\\F[h_002]"
+                                "so I was looking around to see if anyone's interested～♡\\F[h_002]"
                             ]
                         },
                         {
@@ -1295,21 +1295,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "にひっ♡"
+                                "Heh-heh♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "興味ある？　\\F[h_003]"
+                                "Interested?\\F[h_003]"
                             ]
                         },
                         {
@@ -1327,14 +1327,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なっ…なるほど。"
+                                "I-I see."
                             ]
                         },
                         {
@@ -1352,21 +1352,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……ちなみにそれは、"
+                                "...By any chance,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "コスプレなんかもしてくれたりするんだろうか？"
+                                "would you be willing to do cosplay as part of that, too?"
                             ]
                         },
                         {
@@ -1377,21 +1377,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ？"
+                                "Huh?"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "コスプレしてえっちしたいの？　\\F[h_004]"
+                                "You wanna have sex in cosplay?\\F[h_004]"
                             ]
                         },
                         {
@@ -1402,14 +1402,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いや、…例えばだが。"
+                                "Well... hypothetically speaking."
                             ]
                         },
                         {
@@ -1420,14 +1420,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアはおこづかいくれるなら全然いいよ～♡　\\F[h_001]"
+                                "As long as you give me an allowance, I'm totally down～♡\\F[h_001]"
                             ]
                         },
                         {
@@ -1438,14 +1438,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアもちょ～っとコスプレえっちに興味あるしっ♡　\\F[h_003]"
+                                "I'm kinda into trying cosplay sex myself, too♡\\F[h_003]"
                             ]
                         },
                         {
@@ -1456,14 +1456,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本当かい？"
+                                "Really?"
                             ]
                         },
                         {
@@ -1474,14 +1474,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん♡いいよ～♡　\\F[h_001]"
+                                "Yep♡ Sure thing～♡\\F[h_001]"
                             ]
                         },
                         {
@@ -1499,21 +1499,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なんか…すっごく、"
+                                "Somehow... I suddenly really"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おこづかいを君にあげたくなっちゃったよ！"
+                                "feel like giving you an allowance!"
                             ]
                         },
                         {
@@ -1524,21 +1524,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "実は去年の文化祭で、後輩にメイド服を着てもらおうと思って"
+                                "The truth is, I bought a maid outfit for last year's cultural festival"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "メイド服を買ったんだけどね、着てもらえなくて…。"
+                                "hoping an underclassman would wear it, but she turned me down..."
                             ]
                         },
                         {
@@ -1549,21 +1549,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それをリリア君には着てもらって、"
+                                "I'd love to have you put it on and have sex with me,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エッチしたいんだけど…いいかい？"
+                                "Lilia-kun... Would that be okay?"
                             ]
                         },
                         {
@@ -1574,14 +1574,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いいよ～♡　\\F[h_001]"
+                                "Sure thing～♡\\F[h_001]"
                             ]
                         },
                         {
@@ -1592,14 +1592,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあそのメイド服を準備するからちょっと待っててくれ。"
+                                "Then hang on a second while I get the maid outfit ready."
                             ]
                         },
                         {
@@ -1627,14 +1627,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これがそうなんだが…。"
+                                "Here it is..."
                             ]
                         },
                         {
@@ -1645,21 +1645,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふえ？"
+                                "Hweh?"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これがメイド服？　\\F[h_004]"
+                                "This is a maid outfit?\\F[h_004]"
                             ]
                         },
                         {
@@ -1670,21 +1670,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、こんなの、ちょ～えっちじゃんっ！"
+                                "Th-this thing is, like, super slutty!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "部員の子が断ったの当たり前だよ～！　\\F[h_006]"
+                                "No wonder your club member turned it down～!\\F[h_006]"
                             ]
                         },
                         {
@@ -1695,14 +1695,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっぱりこれ着ては…難しいかな？"
+                                "So wearing this... is too much to ask after all?"
                             ]
                         },
                         {
@@ -1713,14 +1713,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へっ？　\\F[h_004]"
+                                "Huh?\\F[h_004]"
                             ]
                         },
                         {
@@ -1731,28 +1731,28 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアは着るよ～♡"
+                                "Oh, I'll totally wear it～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こんなえっちな服着てヤるとか、すっごい濡れそうじゃんっ♡"
+                                "Doing it in an outfit this slutty's gonna get me sooo wet♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "　\\F[h_003]"
+                                "\\F[h_003]"
                             ]
                         },
                         {
@@ -1763,21 +1763,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ヤってるの想像するだけでもたまんないよね～♡"
+                                "Just picturing us fucking in it is already turning me on～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "　\\F[h_003]"
+                                "\\F[h_003]"
                             ]
                         },
                         {
@@ -1857,14 +1857,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ま、まじでっ！"
+                                "R-really?!"
                             ]
                         },
                         {
@@ -1875,14 +1875,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なら！ぜひ、お願いするよ！"
+                                "Then please, by all means!"
                             ]
                         },
                         {
@@ -1893,28 +1893,28 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあちょっと待ってて～♡"
+                                "Okay, wait right there～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "着替えてくるからっ♡"
+                                "I'll go change into it♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "　\\F[h_003]"
+                                "\\F[h_003]"
                             ]
                         },
                         {
@@ -2000,39 +2000,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほらっ♡着替えてきたよ～♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h_maid_001]"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "似合ってる～？"
+                                "Ta-da♡ All changed～♡"
                             ]
                         },
                         {
@@ -2050,28 +2025,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うおおおっ！"
+                                "How do I look～?"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すっごい似合ってるぅっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "乳輪もはみ出してて最高だろっ！"
+                                "\\F[h_maid_001]"
                             ]
                         },
                         {
@@ -2082,14 +2050,46 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふへっ？"
+                                "Whoooa!"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "It looks amazing on you!!"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Even your areolas are peeking out—this is the best!"
+                            ]
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Hweh?"
                             ]
                         },
                         {
@@ -2107,14 +2107,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "興奮しすぎだよ～♡"
+                                "Whoa, you're getting way too worked up～♡"
                             ]
                         },
                         {
@@ -2132,14 +2132,14 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すまない…。たまんな過ぎて…。"
+                                "Sorry... It's just too much to handle..."
                             ]
                         },
                         {
@@ -2150,21 +2150,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そ、それで！"
+                                "S-so!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もうヤってもいいよね！？"
+                                "Can we do it right now?!"
                             ]
                         },
                         {
@@ -2175,14 +2175,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ？"
+                                "Huh?"
                             ]
                         },
                         {
@@ -2200,21 +2200,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ああああっ！"
+                                "Aaaah!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう、抑えられないっ！"
+                                "I can't hold back anymore!"
                             ]
                         },
                         {
@@ -2225,21 +2225,21 @@
                                 0,
                                 0,
                                 2,
-                                "文芸部員"
+                                "Literature Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア君が、可愛いのがいけないんだからなっ！"
+                                "It's your fault for being so cute, Lilia-kun!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁっ！はぁっ！行くよっ！"
+                                "Hah! Hah! Here I go!"
                             ]
                         },
                         {
@@ -2250,14 +2250,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あわわわわっ♡"
+                                "W-w-whoa, hold on!♡"
                             ]
                         },
                         {

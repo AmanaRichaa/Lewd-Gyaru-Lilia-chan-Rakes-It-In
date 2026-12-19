@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "演劇部",
+    "displayName": "Drama Club",
     "encounterList": [],
     "encounterStep": 30,
     "height": 12,
@@ -1285,14 +1285,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すっごい量だね～！　\\F[h_004]"
+                                "Whoa, that's a ton of stuff～!\\F[h_004]"
                             ]
                         },
                         {
@@ -1303,14 +1303,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "何してるの～？　\\F[h_004]"
+                                "What're you doing～?\\F[h_004]"
                             ]
                         },
                         {
@@ -1321,14 +1321,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ん？"
+                                "...Hm?"
                             ]
                         },
                         {
@@ -1339,21 +1339,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "倉庫に演劇用の小道具なんかが置いてあるんだけど、"
+                                "We keep our stage props and stuff in the storage room,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大分散らかってたから、今、整理してるんだ。"
+                                "and it got pretty messy, so I'm organizing it right now."
                             ]
                         },
                         {
@@ -1364,14 +1364,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "衣装なんかも多そうで大変そうだね～。　\\F[h_004]　"
+                                "Looks like you have tons of costumes too—seems like a lot of work～.\\F[h_004]"
                             ]
                         },
                         {
@@ -1382,21 +1382,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まあな。"
+                                "Yeah, pretty much."
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "衣装も多いし大変は大変だな～。"
+                                "We have a lot of costumes, so it definitely is a pain～."
                             ]
                         },
                         {
@@ -1407,21 +1407,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あっ♡"
+                                "...Oh♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もしかして、えっちな衣装もあったりして…♡　\\F[h_003]　"
+                                "Wait, do you maybe have any sexy costumes in there too...?♡\\F[h_003]"
                             ]
                         },
                         {
@@ -1439,21 +1439,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ううんっ！"
+                                "...Ahem!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……えっちな衣装ね。"
+                                "...Sexy costumes, huh."
                             ]
                         },
                         {
@@ -1464,21 +1464,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……うーん。"
+                                "...Hmm."
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な、ないんじゃないかなー…。"
+                                "I-I don't think we have anything like that..."
                             ]
                         },
                         {
@@ -1489,14 +1489,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……そっか～。　\\F[h_006]　"
+                                "...Aww, I see～.\\F[h_006]"
                             ]
                         },
                         {
@@ -1514,28 +1514,28 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっちな衣装あったら、おこづかいはもらうけど、"
+                                "Too bad—if you had one, I'd ask for an allowance, sure,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それ着て、きもち～ことしてあげようと思ったのに～♡"
+                                "but I was gonna put it on and make you feel sooo good～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h_002]　"
+                                "\\F[h_002]"
                             ]
                         },
                         {
@@ -1663,14 +1663,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…えっ？"
+                                "...Huh?"
                             ]
                         },
                         {
@@ -1688,14 +1688,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へっ？　\\F[h_004]　"
+                                "Hmm?\\F[h_004]"
                             ]
                         },
                         {
@@ -1713,14 +1713,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……本当に？"
+                                "...Seriously?"
                             ]
                         },
                         {
@@ -1738,14 +1738,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…リリア、嘘つかないよ。　\\F[h_002]　"
+                                "...I don't lie.\\F[h_002]"
                             ]
                         },
                         {
@@ -1832,21 +1832,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…じ、実はっ、劇で使用した衣装で、"
+                                "...A-actually, from one of our plays,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、俺の好きな衣装があるんだけど…。"
+                                "there's this costume I really like..."
                             ]
                         },
                         {
@@ -1864,14 +1864,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……すっごく、えっちなんだ。"
+                                "...It's super sexy."
                             ]
                         },
                         {
@@ -1933,14 +1933,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……着てくれるかな？"
+                                "...Would you wear it?"
                             ]
                         },
                         {
@@ -1951,14 +1951,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おこづかいくれるなら着てあげるよ～♡　\\F[h_003]　"
+                                "If you give me an allowance, I'll put it on for you～♡\\F[h_003]"
                             ]
                         },
                         {
@@ -1969,14 +1969,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほ、本当に！？"
+                                "F-for real?!"
                             ]
                         },
                         {
@@ -1987,28 +1987,28 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、ちょっと待っててっ！"
+                                "Then wait right here!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "衣装とってくるからっ！"
+                                "I'll go grab the costume!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あとで、おこづかいちゃんと渡すからさっ！"
+                                "And I'll make sure to pay your allowance afterward!"
                             ]
                         },
                         {
@@ -2036,14 +2036,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、これなんだけど…いいかな？"
+                                "I-it's this one... Is it okay?"
                             ]
                         },
                         {
@@ -2054,21 +2054,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あははっ♡"
+                                "Ahaha♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こういうのが好きなんだね～♡　\\F[h_003]　"
+                                "So this is the kind of stuff you're into～♡\\F[h_003]"
                             ]
                         },
                         {
@@ -2079,21 +2079,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いいよ～♡"
+                                "Sure thing～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、着てくるからちょっと待っててね～♡　\\F[h_003]　"
+                                "Wait right here while I go put it on～♡\\F[h_003]"
                             ]
                         },
                         {
@@ -2179,14 +2179,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どお？ \\F[h_bunny_003]　"
+                                "How is it?\\F[h_bunny_003]"
                             ]
                         },
                         {
@@ -2197,14 +2197,14 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリア、えっちでしょ～♡　\\F[h_bunny_003]　"
+                                "Pretty sexy on me, right～?♡\\F[h_bunny_003]"
                             ]
                         },
                         {
@@ -2215,14 +2215,14 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おおおっ！？"
+                                "Whoooa?!"
                             ]
                         },
                         {
@@ -2233,28 +2233,28 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこが、…とは言わないけどっ！"
+                                "I won't say where, but—"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うちの部員の時は足りなくて詰めてたのに、"
+                                "when our club member wore it, she didn't have enough to fill it out and had to stuff it,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "むちむちで足りなくなってるじゃないかっ！"
+                                "and now you're so stacked the fabric's barely enough to hold you in!"
                             ]
                         },
                         {
@@ -2386,21 +2386,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ、えろすぎる…っ！"
+                                "Th-that's way too hot...!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "に、似合いすぎだろうっ！"
+                                "I-it looks way too good on you!"
                             ]
                         },
                         {
@@ -2411,21 +2411,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアのこと、ほめすぎだよ～♡"
+                                "You're praising me way too much～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "照れるじゃん♡　\\F[h_bunny_002]　"
+                                "You're gonna make me blush♡\\F[h_bunny_002]"
                             ]
                         },
                         {
@@ -2436,21 +2436,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それで～♡"
+                                "So～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このあと、リリアに何してほしいの～？　\\F[h_bunny_003]　"
+                                "What do you want me to do to you next～?\\F[h_bunny_003]"
                             ]
                         },
                         {
@@ -2530,28 +2530,28 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっ、俺っ！"
+                                "I-I mean,"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このあとも倉庫整理しないとだから、"
+                                "I still have to finish organizing the storage room after this, so"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "裸になってそこに転がるからさ、またがってくれないかな？"
+                                "I'll strip and lie down right there—could you get on top and ride me?"
                             ]
                         },
                         {
@@ -2562,21 +2562,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ～…♡"
+                                "Ohhh...♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "責められるのが好きなんだぁ～♡　\\F[h_bunny_003]　"
+                                "So you like getting teased and dominated～♡\\F[h_bunny_003]"
                             ]
                         },
                         {
@@ -2587,21 +2587,21 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっ、俺はMじゃないからなっ！"
+                                "I-I'm not a masochist, okay?!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "疲れたら倉庫整理できなくなるからであって…そのっ！"
+                                "It's just that if I get worn out, I won't be able to finish cleaning the storage room... That's all!"
                             ]
                         },
                         {
@@ -2612,21 +2612,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう言い訳しなくていいよ～♡"
+                                "No need to make excuses～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Mでも気にしないし～♡　\\F[h_bunny_002]　"
+                                "I don't mind if you're a masochist～♡\\F[h_bunny_002]"
                             ]
                         },
                         {
@@ -2637,28 +2637,28 @@
                                 0,
                                 0,
                                 2,
-                                "演劇部員"
+                                "Drama Club Member"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "と、とにかく！"
+                                "A-anyway!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺、服脱いでそこに転がるからなっ！"
+                                "I'm gonna strip and lie down right there, okay?!"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…頼むな。"
+                                "...Please."
                             ]
                         },
                         {
@@ -2669,21 +2669,21 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
+                                "Lilia"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "素直になったほうが楽なのに～♡"
+                                "Life's way easier if you're just honest about it～♡"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、いっぱい、いじめてあげるね～♡　\\F[h_bunny_003]　"
+                                "Okay then, I'll tease you real good～♡\\F[h_bunny_003]"
                             ]
                         },
                         {

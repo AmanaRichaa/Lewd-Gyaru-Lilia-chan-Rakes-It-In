@@ -150,4 +150,21 @@ var $plugins = [{
     "AddBetweenLines": "0",
     "AddHeight": "-8"
   }
+}, {
+  "name": "TranslationDisplayFix",
+  "status": true,
+  "description": "Display fix for translated RPG Maker MZ games (dialogue wrap, reflow, ellipsis rendering, UI single-line fit).",
+  "parameters": {
+    "enableMessageWrap": "true",
+    "reflowMode": "sentence",
+    "preventWidows": "true",
+    "widowMaxChars": "8",
+    "rightMargin": "8",
+    "enableSingleLineFit": "true",
+    "maxCompressRatio": "1.25",
+    "minFontScale": "0.60",
+    "enableDrawTextExWrap": "true",
+    "replaceEllipsis": "true",
+    "traceAdjustments": "true"
+  }
 }];
